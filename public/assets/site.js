@@ -92,6 +92,20 @@ function applyLang() {
 
 /* ── Shared init ── */
 document.addEventListener('DOMContentLoaded', () => {
+  /* dropdown — click toggle */
+  document.querySelectorAll('.nav-drop-trigger').forEach(trigger => {
+    const drop = trigger.closest('.nav-drop')
+    trigger.addEventListener('click', e => {
+      e.stopPropagation()
+      const isOpen = drop.classList.contains('open')
+      document.querySelectorAll('.nav-drop').forEach(d => d.classList.remove('open'))
+      if (!isOpen) drop.classList.add('open')
+    })
+  })
+  document.addEventListener('click', () =>
+    document.querySelectorAll('.nav-drop').forEach(d => d.classList.remove('open'))
+  )
+
   /* scroll reveal */
   const obs = new IntersectionObserver(entries =>
     entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('on') }),

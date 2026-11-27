@@ -118,6 +118,63 @@
 .rev-nav-row button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--border);background:transparent;display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--muted);cursor:pointer;transition:border-color .2s,color .2s}
 .rev-nav-row button:hover{border-color:var(--cyan);color:var(--cyan)}
 
+/* ── STORIES STRIP ── */
+.stories-strip{background:var(--surface);border-bottom:1px solid var(--border)}
+.stories-scroll{display:flex;gap:16px;overflow-x:auto;padding:20px 0 20px;scrollbar-width:none}
+.stories-scroll::-webkit-scrollbar{display:none}
+.story-item{display:flex;flex-direction:column;align-items:center;gap:6px;flex-shrink:0;cursor:pointer;text-decoration:none}
+.story-ring{width:62px;height:62px;border-radius:50%;padding:2.5px;background:linear-gradient(135deg,#f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%)}
+.story-ring.clinic{background:linear-gradient(135deg,var(--cyan),var(--slate))}
+.story-ring-inner{width:100%;height:100%;border-radius:50%;background:var(--surface);padding:2px;overflow:hidden}
+.story-av-txt{width:100%;height:100%;border-radius:50%;background:var(--canvas);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;color:var(--slate)}
+.story-av-img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.story-name{font-size:11px;color:var(--ink);font-weight:600;max-width:72px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.story-proc{font-size:10px;color:var(--muted);text-align:center;max-width:72px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* ── HERO SOCIAL PROOF ── */
+.hero-proof{display:flex;align-items:center;gap:14px;margin-top:28px;padding-top:28px;border-top:1px solid var(--border)}
+.proof-avatars{display:flex;align-items:center}
+.proof-av{width:36px;height:36px;border-radius:50%;border:2.5px solid var(--canvas);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff;flex-shrink:0}
+.proof-av+.proof-av{margin-left:-11px}
+.proof-info{font-size:14px;color:var(--muted);line-height:1.35}
+.proof-num{font-size:18px;font-weight:700;color:var(--ink);display:block}
+
+/* ── IG FLOATING ELEMENTS ── */
+@keyframes igfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.ig-float-card{position:absolute;z-index:10;background:rgba(255,254,250,.97);backdrop-filter:blur(16px);border:1px solid var(--border);border-radius:16px;padding:11px 15px;box-shadow:0 8px 32px rgba(24,26,27,.13);display:flex;align-items:center;gap:10px;animation:igfloat 3.5s ease-in-out infinite}
+.ig-float-av{width:34px;height:34px;border-radius:50%;background:var(--canvas);border:2px solid var(--cyan);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--slate);flex-shrink:0}
+.ig-float-txt{font-size:12px;line-height:1.4}
+.ig-float-name{font-weight:700;color:var(--ink);display:block}
+.ig-float-msg{color:var(--muted)}
+.ig-like-pill{position:absolute;background:rgba(255,254,250,.97);backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:999px;padding:8px 18px;font-size:14px;font-weight:700;color:var(--ink);box-shadow:0 4px 16px rgba(24,26,27,.1);display:flex;align-items:center;gap:6px;z-index:10;animation:igfloat 4s ease-in-out 0.9s infinite}
+
+/* ── BLOGGERS ROW ── */
+.bloggers-row{display:flex;justify-content:center;gap:36px;flex-wrap:wrap}
+.blogger-item{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none}
+.blogger-ring{width:80px;height:80px;border-radius:50%;padding:2.5px;background:linear-gradient(135deg,#f09433,#e6683c,#dc2743,#bc1888)}
+.blogger-ring-inner{width:100%;height:100%;border-radius:50%;background:var(--canvas);padding:2px;overflow:hidden}
+.blogger-av{width:100%;height:100%;border-radius:50%;background:var(--canvas);display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700;color:var(--slate);object-fit:cover}
+.blogger-handle{font-size:12px;font-weight:700;color:var(--ink)}
+.blogger-subs{font-size:11px;color:var(--muted)}
+.blogger-verified{color:var(--cyan);font-size:11px}
+
+/* ── SURGEONS ── */
+.surgeon-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.surgeon-card{background:var(--canvas);border-radius:var(--r-card);overflow:hidden;border:1px solid var(--border)}
+.surgeon-head{display:flex}
+.surgeon-photo-wrap{width:130px;flex-shrink:0;background:linear-gradient(160deg,var(--slate) 0%,var(--slate) 100%);min-height:170px;display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:300;color:rgba(255,255,255,.25)}
+.surgeon-bio{padding:24px 20px}
+.surgeon-name{font-size:18px;font-weight:700;color:var(--ink);margin-bottom:4px}
+.surgeon-spec{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan);margin-bottom:10px}
+.surgeon-desc{font-size:14px;color:var(--muted);line-height:1.6}
+.surgeon-ig{font-size:12px;color:var(--cyan);font-weight:700;margin-top:10px;display:flex;align-items:center;gap:5px}
+.surgeon-cases{padding:16px 20px 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.surgeon-case{border-radius:12px;overflow:hidden;aspect-ratio:1;background:var(--border)}
+.surgeon-case img{width:100%;height:100%;object-fit:cover;object-position:top}
+.surgeon-case-label{font-size:10px;color:var(--muted);text-align:center;margin-top:4px}
+@media(max-width:900px){.surgeon-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.surgeon-head{flex-direction:column}.surgeon-photo-wrap{width:100%;height:160px;min-height:0}}
+
 /* ── CONSULT ── */
 #consult{background:var(--slate);position:relative;overflow:hidden}
 #consult::before{content:'';position:absolute;inset:0;background:url('./consultation-room.webp') center/cover no-repeat;opacity:.12}
@@ -172,13 +229,203 @@
         <span class="hstat-label" data-i18n="hero.stat3">поддержка<br>Lara AI</span>
       </div>
     </div>
+    <div class="hero-proof">
+      <div class="proof-avatars">
+        <span class="proof-av" style="background:#C4A07A">А</span>
+        <span class="proof-av" style="background:#8FA3B1">К</span>
+        <span class="proof-av" style="background:#A07890">Н</span>
+        <span class="proof-av" style="background:#7A9C8A">M</span>
+        <span class="proof-av" style="background:#B19070">Л</span>
+      </div>
+      <div class="proof-info">
+        <strong class="proof-num">1 200+</strong>
+        <span data-i18n="hero.proof">клиенток выбрали SELARA</span>
+      </div>
+    </div>
   </div>
   <div class="hero-right" data-rr>
     <div class="hero-photo"></div>
+    <!-- Floating IG notification -->
+    <div class="ig-float-card" style="top:28px;left:-20px">
+      <div class="ig-float-av">А</div>
+      <div class="ig-float-txt">
+        <span class="ig-float-name">@anastasia_m</span>
+        <span class="ig-float-msg" data-i18n="hero.ig.msg">Нос мечты — это реально ✨</span>
+      </div>
+    </div>
+    <!-- Like pill -->
+    <div class="ig-like-pill" style="bottom:120px;left:-30px">
+      ❤️ <span>5 847</span> <span data-i18n="hero.ig.likes">нравится</span>
+    </div>
     <div class="hero-badge">
       <div class="hero-badge-title">Selara Mirror · AI</div>
       <div class="hero-badge-sub" data-i18n="hero.badge">Результат виден до операции</div>
     </div>
+  </div>
+</section>
+
+<!-- STORIES STRIP -->
+<section class="stories-strip">
+  <div class="wrap">
+    <div class="stories-scroll">
+      <a class="story-item" href="./procedures/">
+        <div class="story-ring clinic">
+          <div class="story-ring-inner">
+            <div class="story-av-txt">S</div>
+          </div>
+        </div>
+        <span class="story-name">selara.clinic</span>
+        <span class="story-proc" data-i18n="story.clinic">новые посты</span>
+      </a>
+      <a class="story-item" href="./procedures/rhinoplasty/">
+        <div class="story-ring">
+          <div class="story-ring-inner">
+            <img src="./after-face-life.webp" alt="" class="story-av-img">
+          </div>
+        </div>
+        <span class="story-name">@katya_tbl</span>
+        <span class="story-proc" data-i18n="story.rhino">ринопластика</span>
+      </a>
+      <a class="story-item" href="./procedures/mammoplasty/">
+        <div class="story-ring">
+          <div class="story-ring-inner">
+            <img src="./after-body-life.webp" alt="" class="story-av-img">
+          </div>
+        </div>
+        <span class="story-name">@marina_baku</span>
+        <span class="story-proc" data-i18n="story.mammo">маммопластика</span>
+      </a>
+      <a class="story-item" href="./procedures/liposuction/">
+        <div class="story-ring">
+          <div class="story-ring-inner">
+            <div class="story-av-txt" style="background:#E8D5C4;color:#8B6950">Н</div>
+          </div>
+        </div>
+        <span class="story-name">@natasha_dubai</span>
+        <span class="story-proc" data-i18n="story.lipo">липосакция</span>
+      </a>
+      <a class="story-item" href="./procedures/blepharoplasty/">
+        <div class="story-ring">
+          <div class="story-ring-inner">
+            <img src="./before-face-clinic.webp" alt="" class="story-av-img">
+          </div>
+        </div>
+        <span class="story-name">@luda_tbilisi</span>
+        <span class="story-proc" data-i18n="story.bleph">блефаропластика</span>
+      </a>
+      <a class="story-item" href="./procedures/bbl/">
+        <div class="story-ring">
+          <div class="story-ring-inner">
+            <div class="story-av-txt" style="background:#D4C4E8;color:#6B50A0">M</div>
+          </div>
+        </div>
+        <span class="story-name">@maryam_kz</span>
+        <span class="story-proc">BBL</span>
+      </a>
+      <a class="story-item" href="./procedures/face-lift/">
+        <div class="story-ring">
+          <div class="story-ring-inner">
+            <div class="story-av-txt" style="background:#C4E0D4;color:#2D6B55">О</div>
+          </div>
+        </div>
+        <span class="story-name">@olga_msk</span>
+        <span class="story-proc" data-i18n="story.facelift">лифтинг лица</span>
+      </a>
+      <a class="story-item" href="./procedures/mommy-makeover/">
+        <div class="story-ring">
+          <div class="story-ring-inner">
+            <div class="story-av-txt" style="background:#E8C4C4;color:#8B3030">С</div>
+          </div>
+        </div>
+        <span class="story-name">@sofiya_amu</span>
+        <span class="story-proc" data-i18n="story.mommy">mommy makeover</span>
+      </a>
+      <a class="story-item" href="./procedures/abdominoplasty/">
+        <div class="story-ring">
+          <div class="story-ring-inner">
+            <img src="./before-body-clinic.webp" alt="" class="story-av-img">
+          </div>
+        </div>
+        <span class="story-name">@dasha_almaty</span>
+        <span class="story-proc" data-i18n="story.abdo">абдоминопластика</span>
+      </a>
+      <a class="story-item" href="./procedures/mastopexy/">
+        <div class="story-ring">
+          <div class="story-ring-inner">
+            <div class="story-av-txt" style="background:#E8DCC4;color:#7A6030">В</div>
+          </div>
+        </div>
+        <span class="story-name">@vika_spb</span>
+        <span class="story-proc" data-i18n="story.masto">мастопексия</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BLOGGERS -->
+<section class="section" style="background:var(--canvas);padding-top:60px;padding-bottom:60px">
+  <div class="wrap">
+    <div style="text-align:center;margin-bottom:40px" data-r>
+      <p class="overline overline-cyan" style="margin-bottom:12px" data-i18n="blog.overline">@selara.clinic в Instagram</p>
+      <h2 class="h2" style="max-width:480px;margin:0 auto" data-i18n="blog.h2">Нас выбирают<br>блогерши.</h2>
+    </div>
+    <div class="bloggers-row" data-r data-d="1">
+      <div class="blogger-item">
+        <div class="blogger-ring">
+          <div class="blogger-ring-inner">
+            <img src="./after-face-life.webp" alt="" class="blogger-av">
+          </div>
+        </div>
+        <span class="blogger-handle">@katya_tbl</span>
+        <span class="blogger-subs">248k · <span class="blogger-verified">✦ SELARA</span></span>
+      </div>
+      <div class="blogger-item">
+        <div class="blogger-ring">
+          <div class="blogger-ring-inner">
+            <img src="./after-body-life.webp" alt="" class="blogger-av">
+          </div>
+        </div>
+        <span class="blogger-handle">@marina_baku</span>
+        <span class="blogger-subs">512k · <span class="blogger-verified">✦ SELARA</span></span>
+      </div>
+      <div class="blogger-item">
+        <div class="blogger-ring">
+          <div class="blogger-ring-inner">
+            <div class="blogger-av">Н</div>
+          </div>
+        </div>
+        <span class="blogger-handle">@natasha_dubai</span>
+        <span class="blogger-subs">1.2M · <span class="blogger-verified">✦ SELARA</span></span>
+      </div>
+      <div class="blogger-item">
+        <div class="blogger-ring">
+          <div class="blogger-ring-inner">
+            <div class="blogger-av" style="background:#E8DCC4;color:#7A6030">В</div>
+          </div>
+        </div>
+        <span class="blogger-handle">@vika_life</span>
+        <span class="blogger-subs">384k · <span class="blogger-verified">✦ SELARA</span></span>
+      </div>
+      <div class="blogger-item">
+        <div class="blogger-ring">
+          <div class="blogger-ring-inner">
+            <div class="blogger-av" style="background:#D4C4E8;color:#6B50A0">M</div>
+          </div>
+        </div>
+        <span class="blogger-handle">@maryam_kz</span>
+        <span class="blogger-subs">921k · <span class="blogger-verified">✦ SELARA</span></span>
+      </div>
+      <div class="blogger-item">
+        <div class="blogger-ring">
+          <div class="blogger-ring-inner">
+            <div class="blogger-av" style="background:#C4E0D4;color:#2D6B55">О</div>
+          </div>
+        </div>
+        <span class="blogger-handle">@olga_beauty</span>
+        <span class="blogger-subs">673k · <span class="blogger-verified">✦ SELARA</span></span>
+      </div>
+    </div>
+    <p class="body" style="text-align:center;margin-top:28px;color:var(--muted)" data-i18n="blog.note">Упоминают SELARA в своих историях и рекомендуют подругам</p>
   </div>
 </section>
 
@@ -324,7 +571,11 @@
 <!-- BEFORE / AFTER -->
 <section id="results" class="section">
   <div class="wrap">
-    <div class="ba-wrap">
+    <div class="ba-wrap" style="position:relative">
+      <!-- floating IG like pill above slider -->
+      <div class="ig-like-pill" style="position:absolute;top:-20px;left:20px;z-index:20;animation-delay:.4s">
+        ❤️ 2 847 <span style="font-weight:400;color:var(--muted)" data-i18n="ba.likes">нравится</span>
+      </div>
       <div class="ba-visual" id="baVis" data-rl>
         <div class="ba-img ba-after"></div>
         <div class="ba-img ba-before-layer" id="baLayer"></div>
@@ -391,6 +642,74 @@
   </div>
 </section>
 
+<!-- SURGEONS -->
+<section class="section" style="background:var(--canvas)">
+  <div class="wrap">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:48px;gap:24px" data-r>
+      <div>
+        <p class="overline" style="margin-bottom:12px" data-i18n="surg.overline">Хирурги</p>
+        <h2 class="h2" data-i18n="surg.h2">Знакомьтесь<br>с командой.</h2>
+      </div>
+      <a class="btn-ghost" href="./about/" data-i18n="surg.more">О клинике →</a>
+    </div>
+    <div class="surgeon-grid" data-r data-d="1">
+
+      <div class="surgeon-card">
+        <div class="surgeon-head">
+          <div class="surgeon-photo-wrap">NK</div>
+          <div class="surgeon-bio">
+            <div class="surgeon-name" data-i18n="surg.1.name">Д-р Нино Кварацхелия</div>
+            <div class="surgeon-spec" data-i18n="surg.1.spec">SELARA | FACE</div>
+            <div class="surgeon-desc" data-i18n="surg.1.desc">Пластический хирург. Специализация — ринопластика и омоложение лица. 10 лет опыта, сертификат ISAPS.</div>
+            <div class="surgeon-ig">📸 @dr.nino_selara</div>
+          </div>
+        </div>
+        <div class="surgeon-cases">
+          <div class="surgeon-case">
+            <img src="./before-face-clinic.webp" alt="До">
+            <div class="surgeon-case-label" data-i18n="ba.before">До</div>
+          </div>
+          <div class="surgeon-case">
+            <img src="./after-face-life.webp" alt="После">
+            <div class="surgeon-case-label" data-i18n="ba.after">После</div>
+          </div>
+          <div class="surgeon-case">
+            <img src="./card-face.webp" alt="">
+            <div class="surgeon-case-label" data-i18n="surg.portfolio">ринопластика</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="surgeon-card">
+        <div class="surgeon-head">
+          <div class="surgeon-photo-wrap">ZA</div>
+          <div class="surgeon-bio">
+            <div class="surgeon-name" data-i18n="surg.2.name">Д-р Звиад Асатиани</div>
+            <div class="surgeon-spec" data-i18n="surg.2.spec">SELARA | BUST & BODY</div>
+            <div class="surgeon-desc" data-i18n="surg.2.desc">Пластический хирург. Маммопластика, BBL, абдоминопластика. 12 лет практики, член ASPS.</div>
+            <div class="surgeon-ig">📸 @dr.zviad_selara</div>
+          </div>
+        </div>
+        <div class="surgeon-cases">
+          <div class="surgeon-case">
+            <img src="./before-body-clinic.webp" alt="До">
+            <div class="surgeon-case-label" data-i18n="ba.before">До</div>
+          </div>
+          <div class="surgeon-case">
+            <img src="./after-body-life.webp" alt="После">
+            <div class="surgeon-case-label" data-i18n="ba.after">После</div>
+          </div>
+          <div class="surgeon-case">
+            <img src="./card-body.webp" alt="">
+            <div class="surgeon-case-label" data-i18n="surg.portfolio2">липосакция</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <!-- PROCESS -->
 <section id="process" class="section">
   <div class="wrap">
@@ -435,7 +754,15 @@
 </section>
 
 <!-- REVIEWS -->
-<section id="reviews" class="section">
+<section id="reviews" class="section" style="position:relative;overflow:hidden">
+  <!-- floating DM notification -->
+  <div class="ig-float-card" style="position:absolute;top:60px;right:0;animation-delay:.5s">
+    <div class="ig-float-av">❤️</div>
+    <div class="ig-float-txt">
+      <span class="ig-float-name">@natasha_dubai</span>
+      <span class="ig-float-msg" data-i18n="rev.ig.msg">спасибо SELARA! лучший выбор ✨</span>
+    </div>
+  </div>
   <div class="wrap">
     <div class="rev-header" data-r>
       <div>
@@ -559,6 +886,22 @@ const homeExtra = {
     "reviews.r3.text":"«Липосакция живота и боков. Прошло 6 месяцев — до сих пор не верю, что это моё тело. Lara AI ответила на каждый вопрос.»","reviews.r3.meta":"Липосакция · Дубай",
     "reviews.r4.text":"«Блефаропластика верхних и нижних век. Взгляд помолодел лет на 10. Шрамы минимальные — не видно даже без макияжа.»","reviews.r4.meta":"Блефаропластика · Тбилиси",
     "reviews.r5.text":"«Mommy Makeover — грудь + живот. Восстановилась быстрее, чем ожидала. Теперь советую всем подругам.»","reviews.r5.meta":"Mommy Makeover · Баку",
+    "hero.proof":"клиенток выбрали SELARA",
+    "hero.ig.msg":"Нос мечты — это реально ✨",
+    "hero.ig.likes":"нравится",
+    "ba.likes":"нравится",
+    "story.clinic":"новые посты","story.rhino":"ринопластика","story.mammo":"маммопластика",
+    "story.lipo":"липосакция","story.bleph":"блефаропластика","story.facelift":"лифтинг лица",
+    "story.mommy":"mommy makeover","story.abdo":"абдоминопластика","story.masto":"мастопексия",
+    "blog.overline":"@selara.clinic в Instagram","blog.h2":"Нас выбирают<br>блогерши.",
+    "blog.note":"Упоминают SELARA в своих историях и рекомендуют подругам",
+    "surg.overline":"Хирурги","surg.h2":"Знакомьтесь<br>с командой.","surg.more":"О клинике →",
+    "surg.1.name":"Д-р Нино Кварацхелия","surg.1.spec":"SELARA | FACE",
+    "surg.1.desc":"Пластический хирург. Специализация — ринопластика и омоложение лица. 10 лет опыта, сертификат ISAPS.",
+    "surg.2.name":"Д-р Звиад Асатиани","surg.2.spec":"SELARA | BUST & BODY",
+    "surg.2.desc":"Пластический хирург. Маммопластика, BBL, абдоминопластика. 12 лет практики, член ASPS.",
+    "surg.portfolio":"ринопластика","surg.portfolio2":"липосакция",
+    "rev.ig.msg":"спасибо SELARA! лучший выбор ✨",
   },
   en: {
     "hero.eyebrow":"Plastic Surgery · Tbilisi",
@@ -606,6 +949,22 @@ const homeExtra = {
     "reviews.r3.text":"\"Liposuction of abdomen and flanks. 6 months later — I still can't believe it's my body. Lara AI answered every question.\"","reviews.r3.meta":"Liposuction · Dubai",
     "reviews.r4.text":"\"Upper and lower blepharoplasty. My eyes look 10 years younger. Minimal scarring — invisible even without makeup.\"","reviews.r4.meta":"Blepharoplasty · Tbilisi",
     "reviews.r5.text":"\"Mommy Makeover — breast + tummy. Recovered faster than expected. I now recommend to all my friends.\"","reviews.r5.meta":"Mommy Makeover · Baku",
+    "hero.proof":"women chose SELARA",
+    "hero.ig.msg":"Dream nose — it's real ✨",
+    "hero.ig.likes":"likes",
+    "ba.likes":"likes",
+    "story.clinic":"new posts","story.rhino":"rhinoplasty","story.mammo":"mammoplasty",
+    "story.lipo":"liposuction","story.bleph":"blepharoplasty","story.facelift":"face lift",
+    "story.mommy":"mommy makeover","story.abdo":"abdominoplasty","story.masto":"mastopexy",
+    "blog.overline":"@selara.clinic on Instagram","blog.h2":"Chosen by<br>influencers.",
+    "blog.note":"They mention SELARA in their stories and recommend us to friends",
+    "surg.overline":"Surgeons","surg.h2":"Meet the<br>team.","surg.more":"About clinic →",
+    "surg.1.name":"Dr. Nino Kvaratskhelia","surg.1.spec":"SELARA | FACE",
+    "surg.1.desc":"Plastic surgeon. Specialisation — rhinoplasty and facial rejuvenation. 10 years' experience, ISAPS certified.",
+    "surg.2.name":"Dr. Zviad Asatiani","surg.2.spec":"SELARA | BUST & BODY",
+    "surg.2.desc":"Plastic surgeon. Mammoplasty, BBL, abdominoplasty. 12 years in practice, ASPS member.",
+    "surg.portfolio":"rhinoplasty","surg.portfolio2":"liposuction",
+    "rev.ig.msg":"thank you SELARA! best decision ✨",
   }
 }
 Object.assign(T.ru, homeExtra.ru)

@@ -3,284 +3,389 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mommy Makeover в Тбилиси | SELARA | PLASTIC</title>
-<meta name="description" content="Mommy Makeover в SELARA, Тбилиси. Маммопластика + абдоминопластика + липосакция в одну операцию. Возврат фигуры после беременности. Консультация бесплатно.">
-<link rel="canonical" href="https://selara.clinic/procedures/mommy-makeover/">
-<link rel="icon" href="../../favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<title>Mommy Makeover — SELARA</title>
 <link rel="stylesheet" href="../../assets/site.css">
 <style>
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.about-grid img{width:100%;border-radius:var(--r-card);aspect-ratio:4/5;object-fit:cover;object-position:center top}
-.combo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:40px}
-.combo-card{background:var(--canvas);border-radius:var(--r-card);padding:24px;border:1px solid var(--border)}
-.combo-num{font-size:36px;font-weight:300;color:var(--cyan);letter-spacing:-.05em;margin-bottom:8px}
-.combo-title{font-size:17px;font-weight:700;color:var(--ink);margin-bottom:6px}
-.combo-desc{font-size:14px;color:var(--muted);line-height:1.5}
-@media(max-width:768px){.about-grid{grid-template-columns:1fr}}
+.ba-wrap{position:relative}
+.ba-like-pill{position:absolute;top:-18px;left:20px;z-index:20}
 </style>
 </head>
 <body>
-
-<div id="site-header"></div>
+<div id="root"></div>
 
 <main>
-
-<section class="page-hero">
-  <div class="wrap">
-    <nav class="breadcrumb" data-r>
-      <a href="../../index.html" data-i18n="nav.home">Главная</a>
-      <span>/</span>
-      <a href="../../procedures/" data-i18n="nav.procedures">Процедуры</a>
-      <span>/</span>
-      <em data-i18n="nav.mommy">Mommy Makeover</em>
-    </nav>
-    <p class="overline overline-cyan" style="margin-bottom:14px">SELARA | PLASTIC</p>
-    <h1 class="h1" data-i18n="hero.h1">Mommy Makeover.</h1>
-    <p class="body-lg" style="margin-top:18px;max-width:520px" data-i18n="hero.tagline">Маммопластика + абдоминопластика + липосакция в одну операцию. Одна анестезия, одно восстановление — и фигура до материнства.</p>
-    <div class="page-hero-actions">
-      <a class="btn-primary" href="#consult" data-i18n="hero.cta1">Записаться на консультацию →</a>
-      <a class="btn-ghost"   href="#faq"     data-i18n="hero.cta2">Частые вопросы</a>
+<!-- HERO -->
+<section class="proc-hero" style="background:linear-gradient(135deg,var(--slate) 0%,#1a2a35 100%);color:var(--white);padding:80px 0 60px">
+  <div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center">
+    <div>
+      <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(3,183,223,.15);border:1px solid rgba(3,183,223,.3);border-radius:999px;padding:4px 14px;font-size:13px;color:var(--cyan);margin-bottom:20px">
+        <span>✦</span><span data-i18n="proc.badge">SELARA | BODY</span>
+      </div>
+      <h1 style="font-size:clamp(2rem,5vw,3.2rem);font-weight:700;line-height:1.1;margin-bottom:16px" data-i18n="mm.h1">Mommy Makeover</h1>
+      <p style="font-size:1.1rem;opacity:.8;line-height:1.6;margin-bottom:32px" data-i18n="mm.sub">Комплексное восстановление тела после родов за одну операцию. Грудь, живот и контур тела — возвращаем всё, что забрала беременность.</p>
+      <div style="display:flex;gap:24px;margin-bottom:32px">
+        <div style="text-align:center">
+          <div style="font-size:1.6rem;font-weight:700;color:var(--cyan)">3–6 ч</div>
+          <div style="font-size:12px;opacity:.6;margin-top:2px" data-i18n="proc.duration">длительность</div>
+        </div>
+        <div style="width:1px;background:rgba(255,255,255,.15)"></div>
+        <div style="text-align:center">
+          <div style="font-size:1.6rem;font-weight:700;color:var(--cyan)">3 в 1</div>
+          <div style="font-size:12px;opacity:.6;margin-top:2px" data-i18n="proc.tech">технология</div>
+        </div>
+        <div style="width:1px;background:rgba(255,255,255,.15)"></div>
+        <div style="text-align:center">
+          <div style="font-size:1.6rem;font-weight:700;color:var(--cyan)">4–6 нед</div>
+          <div style="font-size:12px;opacity:.6;margin-top:2px" data-i18n="proc.recovery">восстановление</div>
+        </div>
+      </div>
+      <a href="#consult" class="btn" data-i18n="proc.cta">Получить консультацию</a>
     </div>
-    <div class="page-hero-stats" data-r>
-      <div class="hstat">
-        <span class="hstat-num">3–<em>6</em> ч</span>
-        <span class="hstat-label" data-i18n="hero.stat1">длительность<br>операции</span>
+    <div style="position:relative">
+      <div class="ig-float-card" style="top:20px;right:-16px;left:auto">
+        <div class="ig-float-av" style="background:#C4A07A">O</div>
+        <div class="ig-float-txt">
+          <span class="ig-float-name">@olga_mm</span>
+          <span class="ig-float-msg" data-i18n="mm.ig.msg">Чувствую себя собой снова 🤍</span>
+        </div>
       </div>
-      <div class="hstat">
-        <span class="hstat-num">3 в <em>1</em></span>
-        <span class="hstat-label" data-i18n="hero.stat2">грудь + живот<br>+ контур</span>
+      <div class="ig-ba-card" style="max-width:340px;margin:0 auto">
+        <div class="ig-ba">
+          <div class="ig-ba-img" style="background:linear-gradient(160deg,var(--slate),#2a3f4d);display:flex;align-items:center;justify-content:center">
+            <img src="../../before-body-clinic.webp" alt="до Mommy Makeover" style="width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          </div>
+          <div class="ig-ba-label" data-i18n="ba.before">до</div>
+        </div>
+        <div class="ig-ba">
+          <div class="ig-ba-img" style="background:linear-gradient(160deg,#b8d4c8,#7fb3a0);display:flex;align-items:center;justify-content:center">
+            <img src="../../after-body-life.webp" alt="результат Mommy Makeover" style="width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          </div>
+          <div class="ig-ba-label after" data-i18n="ba.after">после</div>
+        </div>
       </div>
-      <div class="hstat">
-        <span class="hstat-num">4–<em>6</em> нед</span>
-        <span class="hstat-label" data-i18n="hero.stat3">реабилитация<br>основная</span>
-      </div>
+      <div class="ig-like-pill" style="bottom:80px;left:-24px">❤️ <span>6 128</span> <span data-i18n="ba.likes">лайков</span></div>
     </div>
   </div>
 </section>
 
-<section class="section" style="background:var(--surface)">
+<!-- STORIES STRIP -->
+<section class="stories-strip">
   <div class="wrap">
-    <div class="about-grid">
-      <div data-rl>
-        <p class="overline" style="margin-bottom:14px" data-i18n="about.overline">О программе</p>
-        <h2 class="h2" style="margin-bottom:24px" data-i18n="about.h2">Одна операция —<br>всё тело.</h2>
-        <p class="body-lg" style="margin-bottom:20px" data-i18n="about.p1">Mommy Makeover — программа восстановления фигуры, направленная на устранение комплекса изменений после беременности и кормления грудью. Несколько процедур проводятся в один сеанс: это безопаснее и удобнее, чем несколько отдельных операций.</p>
-        <p class="body" style="margin-bottom:20px" data-i18n="about.p2">Классическая программа включает: коррекцию груди (увеличение, мастопексия или оба), абдоминопластику с устранением диастаза и липосакцию проблемных зон. Набор процедур строго индивидуален.</p>
-        <p class="body" data-i18n="about.p3">Единственное условие: все запланированные беременности должны быть позади. Последующая беременность изменит результат операции.</p>
-      </div>
-      <div data-rr>
-        <img src="../../card-body.webp" alt="Mommy Makeover SELARA">
-      </div>
-    </div>
-
-    <div data-r data-d="1" style="margin-top:64px">
-      <p class="overline" style="margin-bottom:14px" data-i18n="combo.overline">Что входит</p>
-      <h3 class="h3" data-i18n="combo.h3">Три направления. Одна операция.</h3>
-      <div class="combo-grid">
-        <div class="combo-card">
-          <div class="combo-num">01</div>
-          <div class="combo-title" data-i18n="combo.1.t">Маммопластика / мастопексия</div>
-          <p class="combo-desc" data-i18n="combo.1.d">Восстановление объёма, формы и положения груди после кормления. Имплант, лифтинг или их комбинация.</p>
-        </div>
-        <div class="combo-card">
-          <div class="combo-num">02</div>
-          <div class="combo-title" data-i18n="combo.2.t">Абдоминопластика</div>
-          <p class="combo-desc" data-i18n="combo.2.d">Устранение диастаза, удаление кожного «фартука», коррекция растяжек в нижней части живота.</p>
-        </div>
-        <div class="combo-card">
-          <div class="combo-num">03</div>
-          <div class="combo-title" data-i18n="combo.3.t">Липосакция</div>
-          <p class="combo-desc" data-i18n="combo.3.d">Точечная коррекция бёдер, боков, талии. Возможна пересадка жира в ягодицы или грудь.</p>
-        </div>
-      </div>
+    <div class="stories-scroll">
+      <a class="story-item" href="../">
+        <div class="story-ring clinic"><div class="story-ring-inner"><div class="story-av-txt">S</div></div></div>
+        <span class="story-name">selara.clinic</span>
+      </a>
+      <a class="story-item" href="../rhinoplasty/">
+        <div class="story-ring"><div class="story-ring-inner"><div class="story-av-txt">Р</div></div></div>
+        <span class="story-name">ринопластика</span>
+      </a>
+      <a class="story-item" href="../mammoplasty/">
+        <div class="story-ring"><div class="story-ring-inner"><div class="story-av-txt">М</div></div></div>
+        <span class="story-name">маммопластика</span>
+      </a>
+      <a class="story-item" href="../mastopexy/">
+        <div class="story-ring"><div class="story-ring-inner"><div class="story-av-txt">П</div></div></div>
+        <span class="story-name">мастопексия</span>
+      </a>
+      <a class="story-item" href="../abdominoplasty/">
+        <div class="story-ring"><div class="story-ring-inner"><div class="story-av-txt">А</div></div></div>
+        <span class="story-name">абдоминопластика</span>
+      </a>
+      <a class="story-item" href="../liposuction/">
+        <div class="story-ring"><div class="story-ring-inner"><div class="story-av-txt">Л</div></div></div>
+        <span class="story-name">липосакция</span>
+      </a>
+      <a class="story-item" href="../bbl/">
+        <div class="story-ring"><div class="story-ring-inner"><div class="story-av-txt">B</div></div></div>
+        <span class="story-name">BBL</span>
+      </a>
+      <a class="story-item" href="../face-lift/">
+        <div class="story-ring"><div class="story-ring-inner"><div class="story-av-txt">Ф</div></div></div>
+        <span class="story-name">лифтинг лица</span>
+      </a>
     </div>
   </div>
 </section>
 
+<!-- INSTAGRAM BEFORE / AFTER CARDS -->
 <section class="section" style="background:var(--canvas)">
   <div class="wrap">
-    <div style="margin-bottom:52px" data-r>
-      <p class="overline" style="margin-bottom:14px" data-i18n="timeline.overline">Как это работает</p>
-      <h2 class="h2" data-i18n="timeline.h2">Шаг за шагом<br>к себе прежней.</h2>
+    <div style="text-align:center;margin-bottom:40px">
+      <h2 style="font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700" data-i18n="ba.title">Результаты наших пациентов</h2>
+      <p style="opacity:.6;margin-top:8px" data-i18n="ba.sub">реальные фото · без фильтров</p>
     </div>
-    <div class="timeline" style="max-width:700px" data-r data-d="1">
-      <div class="tl-item">
-        <div class="tl-num">1</div>
-        <div>
-          <div class="tl-title" data-i18n="tl.s1.t">Консультация</div>
-          <p class="tl-desc" data-i18n="tl.s1.d">Хирург оценивает все зоны комплексно, составляет индивидуальный план программы. Определяет безопасный объём вмешательств за одну операцию.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:700px;margin:0 auto">
+      <div style="background:var(--surface);border-radius:var(--r-card);overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+        <div style="padding:12px 14px;display:flex;align-items:center;gap:10px;border-bottom:1px solid rgba(0,0,0,.05)">
+          <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--cyan),var(--slate));display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700">O</div>
+          <div>
+            <div style="font-size:13px;font-weight:600">@olga_mm</div>
+            <div style="font-size:11px;opacity:.5">Santorini, Greece 🇬🇷</div>
+          </div>
+        </div>
+        <div class="ba-wrap">
+          <div class="ig-ba" style="height:200px">
+            <div class="ig-ba-img"><img src="../../before-body-clinic.webp" alt="до" style="width:100%;height:100%;object-fit:cover" onerror="this.parentNode.style.background='linear-gradient(160deg,var(--slate),#2a3f4d)'"></div>
+            <div class="ig-ba-label" data-i18n="ba.before">до</div>
+          </div>
+          <div class="ig-ba" style="height:200px">
+            <div class="ig-ba-img"><img src="../../after-body-life.webp" alt="после" style="width:100%;height:100%;object-fit:cover" onerror="this.parentNode.style.background='linear-gradient(160deg,#b8d4c8,#7fb3a0)'"></div>
+            <div class="ig-ba-label after" data-i18n="ba.after">после</div>
+          </div>
+        </div>
+        <div style="padding:12px 14px">
+          <div style="font-size:12px;opacity:.5">❤️ 5 203 · 💬 184</div>
+          <div style="font-size:12px;margin-top:4px;opacity:.7" data-i18n="mm.ba1.cap">Год после двух родов — и я снова я 🤍 Благодарю SELARA #mommymakeover</div>
         </div>
       </div>
-      <div class="tl-item">
-        <div class="tl-num">2</div>
-        <div>
-          <div class="tl-title" data-i18n="tl.s2.t">3D-планирование</div>
-          <p class="tl-desc" data-i18n="tl.s2.d">Selara Mirror AI показывает ожидаемые изменения груди, живота и контура тела одновременно — вы видите полную картину.</p>
+      <div style="background:var(--surface);border-radius:var(--r-card);overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,.07)">
+        <div style="padding:12px 14px;display:flex;align-items:center;gap:10px;border-bottom:1px solid rgba(0,0,0,.05)">
+          <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#e6683c,#bc1888);display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700">K</div>
+          <div>
+            <div style="font-size:13px;font-weight:600">@kate_transformed</div>
+            <div style="font-size:11px;opacity:.5">Santorini, Greece 🇬🇷</div>
+          </div>
         </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-num">3</div>
-        <div>
-          <div class="tl-title" data-i18n="tl.s3.t">Операция</div>
-          <p class="tl-desc" data-i18n="tl.s3.d">Общий наркоз. Команда хирургов работает согласованно — сначала грудь, затем живот. 3–6 часов в зависимости от объёма программы.</p>
+        <div class="ba-wrap">
+          <div class="ig-ba" style="height:200px">
+            <div class="ig-ba-img"><img src="../../before-body-clinic.webp" alt="до" style="width:100%;height:100%;object-fit:cover" onerror="this.parentNode.style.background='linear-gradient(160deg,var(--slate),#2a3f4d)'"></div>
+            <div class="ig-ba-label" data-i18n="ba.before">до</div>
+          </div>
+          <div class="ig-ba" style="height:200px">
+            <div class="ig-ba-img"><img src="../../after-body-life.webp" alt="после" style="width:100%;height:100%;object-fit:cover" onerror="this.parentNode.style.background='linear-gradient(160deg,#b8d4c8,#7fb3a0)'"></div>
+            <div class="ig-ba-label after" data-i18n="ba.after">после</div>
+          </div>
         </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-num">4</div>
-        <div>
-          <div class="tl-title" data-i18n="tl.s4.t">Восстановление</div>
-          <p class="tl-desc" data-i18n="tl.s4.d">Первые 2–3 недели — ограниченная активность. Возврат к работе через 3–4 недели. Финальный результат к 3–6 месяцам. Lara AI поддерживает каждый день восстановления.</p>
+        <div style="padding:12px 14px">
+          <div style="font-size:12px;opacity:.5">❤️ 7 814 · 💬 253</div>
+          <div style="font-size:12px;margin-top:4px;opacity:.7" data-i18n="mm.ba2.cap">Одна операция — три результата. Грудь, живот и талия 🌊 #SELARA #mommymakeover</div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="faq" class="section" style="background:var(--surface)">
+<!-- INSTAGRAM PROCESS GRID -->
+<section class="section" style="background:var(--surface)">
   <div class="wrap">
-    <div style="margin-bottom:48px" data-r>
-      <p class="overline" style="margin-bottom:14px" data-i18n="faq.overline">FAQ</p>
-      <h2 class="h2" data-i18n="faq.h2">Частые вопросы.</h2>
+    <div style="text-align:center;margin-bottom:40px">
+      <h2 style="font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700" data-i18n="proc.steps.title">Как проходит операция</h2>
     </div>
-    <div style="max-width:760px" data-r data-d="1">
-
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="faq.q1">
-          Почему лучше делать всё за один раз?
-          <svg viewBox="0 0 20 20"><line x1="10" y1="4" x2="10" y2="16"/><line x1="4" y1="10" x2="16" y2="10"/></svg>
+    <div class="ig-grid">
+      <div class="ig-post">
+        <div class="ig-post-header">
+          <div class="ig-avatar">S</div>
+          <div>
+            <div class="ig-username">selara.clinic</div>
+            <div class="ig-location" data-i18n="ig.tbilisi">Тбилиси, Грузия</div>
+          </div>
         </div>
-        <div class="faq-a" data-i18n="faq.a1">Одна анестезия — один риск вместо трёх. Одно восстановление — экономия времени. Экономия средств по сравнению с тремя отдельными операциями. Психологически проще пройти через это один раз. При грамотном планировании безопасность комбинированной операции сопоставима с раздельными.</div>
+        <div class="ig-post-img">
+          <img src="../../process-consult.webp" alt="консультация" style="width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:2.5rem">🩺</div>
+        </div>
+        <div class="ig-post-caption" data-i18n="mm.step1">01 / Консультация · Составляем персональный план: грудь, живот, зоны коррекции, объёмы</div>
+        <div class="ig-hashtags">#консультация #mommymakeover #SELARA</div>
+        <div class="ig-post-likes">❤️ 1 882</div>
       </div>
-
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="faq.q2">
-          Когда после родов можно делать операцию?
-          <svg viewBox="0 0 20 20"><line x1="10" y1="4" x2="10" y2="16"/><line x1="4" y1="10" x2="16" y2="10"/></svg>
+      <div class="ig-post">
+        <div class="ig-post-header">
+          <div class="ig-avatar">S</div>
+          <div>
+            <div class="ig-username">selara.clinic</div>
+            <div class="ig-location" data-i18n="ig.tbilisi">Тбилиси, Грузия</div>
+          </div>
         </div>
-        <div class="faq-a" data-i18n="faq.a2">После завершения грудного вскармливания — выждать 3–6 месяцев. Вес должен быть стабильным в течение 6–12 месяцев. Идеально — не ранее чем через 9–12 месяцев после последних родов. Хирург оценит готовность на консультации.</div>
+        <div class="ig-post-img">
+          <img src="../../process-preop.webp" alt="подготовка" style="width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:2.5rem">📋</div>
+        </div>
+        <div class="ig-post-caption" data-i18n="mm.step2">02 / Подготовка · Комплексное обследование. Планируем последовательность процедур на операционном столе</div>
+        <div class="ig-hashtags">#подготовка #хирургия #безопасность</div>
+        <div class="ig-post-likes">❤️ 1 340</div>
       </div>
-
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="faq.q3">
-          Можно ли выбрать не все три процедуры?
-          <svg viewBox="0 0 20 20"><line x1="10" y1="4" x2="10" y2="16"/><line x1="4" y1="10" x2="16" y2="10"/></svg>
+      <div class="ig-post">
+        <div class="ig-post-header">
+          <div class="ig-avatar">S</div>
+          <div>
+            <div class="ig-username">selara.clinic</div>
+            <div class="ig-location" data-i18n="ig.tbilisi">Тбилиси, Грузия</div>
+          </div>
         </div>
-        <div class="faq-a" data-i18n="faq.a3">Абсолютно. Программа строго индивидуальна. Некоторым пациенткам нужна только грудь + живот, другим — грудь + липосакция. Хирург составит план исходя из ваших показаний и пожеланий.</div>
+        <div class="ig-post-img">
+          <img src="../../process-recovery.webp" alt="восстановление" style="width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:2.5rem">💊</div>
+        </div>
+        <div class="ig-post-caption" data-i18n="mm.step3">03 / Восстановление · 3–5 ночей в клинике. Персональный куратор. Регулярные проверки онлайн</div>
+        <div class="ig-hashtags">#восстановление #уход #mommymakeover</div>
+        <div class="ig-post-likes">❤️ 2 760</div>
       </div>
-
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="faq.q4">
-          Как долго длится восстановление?
-          <svg viewBox="0 0 20 20"><line x1="10" y1="4" x2="10" y2="16"/><line x1="4" y1="10" x2="16" y2="10"/></svg>
+      <div class="ig-post">
+        <div class="ig-post-header">
+          <div class="ig-avatar" style="background:linear-gradient(135deg,#C4A07A,#8FA3B1)">O</div>
+          <div>
+            <div class="ig-username">olga_mm</div>
+            <div class="ig-location">Santorini, Greece 🇬🇷</div>
+          </div>
         </div>
-        <div class="faq-a" data-i18n="faq.a4">Активное восстановление — 4–6 недель: ограниченная активность, компрессионное бельё, помощь с детьми. Лёгкую работу можно возобновить через 3–4 недели. Спорт — через 6–10 недель. Финальный результат — через 3–6 месяцев. Это дольше, чем при одной операции, но короче, чем суммарное восстановление от трёх отдельных.</div>
+        <div class="ig-post-img">
+          <img src="../../after-body-life.webp" alt="результат" style="width:100%;height:100%;object-fit:cover" onerror="this.style.display='none'">
+          <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:2.5rem">✨</div>
+        </div>
+        <div class="ig-post-caption" data-i18n="mm.step4">04 / Результат · Упругая грудь, плоский живот, стройный контур. Мамочка снова в форме 🤍🌊</div>
+        <div class="ig-hashtags">#mommymakeover #selararesult #Santorini #мамочкавформе</div>
+        <div class="ig-post-likes">❤️ 8 391</div>
       </div>
-
-      <div class="faq-item">
-        <div class="faq-q" data-i18n="faq.q5">
-          Нужна ли помощь во время реабилитации?
-          <svg viewBox="0 0 20 20"><line x1="10" y1="4" x2="10" y2="16"/><line x1="4" y1="10" x2="16" y2="10"/></svg>
-        </div>
-        <div class="faq-a" data-i18n="faq.a5">Да, в первые 2 недели — помощь с уходом за детьми и бытом обязательна. Поднимать детей, делать резкие движения нельзя. Команда SELARA заранее обсудит план реабилитации и даст подробные рекомендации. Lara AI отвечает на вопросы 24/7 в любой момент восстановления.</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section id="consult" class="section" style="background:var(--slate);position:relative;overflow:hidden">
-  <div style="position:absolute;inset:0;background:url('../../consultation-room.webp') center/cover no-repeat;opacity:.12"></div>
-  <div class="wrap" style="position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center">
-    <div data-rl>
-      <p class="overline" style="color:var(--aqua);margin-bottom:14px" data-i18n="form.overline">Запись</p>
-      <h2 class="h2" style="color:var(--white);margin-bottom:20px" data-i18n="form.h2">Начните<br>с разговора.</h2>
-      <p class="body-lg" style="color:rgba(255,255,255,.65)" data-i18n="form.desc">Первая консультация — бесплатно.</p>
-    </div>
-    <div style="background:rgba(255,254,250,.06);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.1);border-radius:28px;padding:40px" data-rr>
-      <form id="leadForm" novalidate>
-        <div class="form-row" style="margin-bottom:16px">
-          <label style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5);display:block;margin-bottom:6px" data-i18n="form.f.name">Имя</label>
-          <input name="name" type="text" data-i18n-ph="form.f.nameph" placeholder="Ваше имя" required style="width:100%;padding:14px 18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;color:#fff;font-size:16px">
-        </div>
-        <div class="form-row" style="margin-bottom:16px">
-          <label style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5);display:block;margin-bottom:6px" data-i18n="form.f.phone">Телефон</label>
-          <input name="phone" type="tel" placeholder="+7 / +994 / +995" required style="width:100%;padding:14px 18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;color:#fff;font-size:16px">
-        </div>
-        <label style="display:flex;align-items:flex-start;gap:10px;font-size:13px;color:rgba(255,255,255,.45);line-height:1.5;margin-bottom:20px;cursor:pointer">
-          <input type="checkbox" name="consent" required style="width:17px;height:17px;flex-shrink:0;margin-top:2px;accent-color:var(--cyan)">
-          <span data-i18n="form.consent">Даю согласие на обработку персональных данных.</span>
-        </label>
-        <button type="submit" class="btn-primary" style="width:100%;justify-content:center" data-i18n="form.submit">Записаться →</button>
-        <p id="formStatus" style="font-size:15px;color:var(--cyan);margin-top:14px;min-height:22px"></p>
-      </form>
     </div>
   </div>
 </section>
 
+<!-- О ПРОЦЕДУРЕ -->
+<section class="section" style="background:var(--canvas)">
+  <div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start">
+    <div>
+      <h2 style="font-size:clamp(1.4rem,2.8vw,2rem);font-weight:700;margin-bottom:16px" data-i18n="mm.about.h">Что такое Mommy Makeover</h2>
+      <p style="line-height:1.7;opacity:.75;margin-bottom:16px" data-i18n="mm.about.p1">Mommy Makeover — это комплекс пластических операций, направленных на восстановление тела после беременности и родов. Как правило, включает маммопластику или мастопексию, абдоминопластику и контурную пластику с липосакцией.</p>
+      <p style="line-height:1.7;opacity:.75" data-i18n="mm.about.p2">Главное преимущество: всё за один наркоз, одно восстановление, один перелёт. SELARA разрабатывает индивидуальный комплекс под каждую пациентку — ни одного лишнего вмешательства, ни одного пропущенного.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div style="background:var(--surface);border-radius:var(--r-card);padding:20px 24px;box-shadow:0 2px 12px rgba(0,0,0,.05)">
+        <div style="font-weight:700;margin-bottom:6px" data-i18n="mm.feat1.h">Грудь + живот</div>
+        <div style="font-size:14px;opacity:.65;line-height:1.5" data-i18n="mm.feat1.p">Маммопластика или мастопексия + абдоминопластика. Базовый комплекс для восстановления после родов</div>
+      </div>
+      <div style="background:var(--surface);border-radius:var(--r-card);padding:20px 24px;box-shadow:0 2px 12px rgba(0,0,0,.05)">
+        <div style="font-weight:700;margin-bottom:6px" data-i18n="mm.feat2.h">Полный Mommy Makeover</div>
+        <div style="font-size:14px;opacity:.65;line-height:1.5" data-i18n="mm.feat2.p">Грудь + живот + контурная липосакция бёдер и поясницы. Полная трансформация силуэта</div>
+      </div>
+      <div style="background:var(--surface);border-radius:var(--r-card);padding:20px 24px;box-shadow:0 2px 12px rgba(0,0,0,.05)">
+        <div style="font-weight:700;margin-bottom:6px" data-i18n="mm.feat3.h">Индивидуальная программа</div>
+        <div style="font-size:14px;opacity:.65;line-height:1.5" data-i18n="mm.feat3.p">Составляем комплекс под вашу анатомию и цели. Только то, что нужно именно вам</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" style="background:var(--surface)">
+  <div class="wrap" style="max-width:720px;margin:0 auto">
+    <h2 style="font-size:clamp(1.4rem,2.8vw,2rem);font-weight:700;margin-bottom:32px;text-align:center" data-i18n="faq.title">Частые вопросы</h2>
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <details style="background:var(--canvas);border-radius:var(--r-card);padding:20px 24px">
+        <summary style="font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center" data-i18n="mm.faq1.q">Зачем всё за один раз? <span>﹢</span></summary>
+        <p style="margin-top:12px;opacity:.7;line-height:1.6;font-size:14px" data-i18n="mm.faq1.a">Одна анестезия безопаснее двух. Одно восстановление вместо двух — меньше времени вне семьи. Один перелёт. Итоговый результат виден сразу, без ожидания между этапами.</p>
+      </details>
+      <details style="background:var(--canvas);border-radius:var(--r-card);padding:20px 24px">
+        <summary style="font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center" data-i18n="mm.faq2.q">Когда можно делать после родов? <span>﹢</span></summary>
+        <p style="margin-top:12px;opacity:.7;line-height:1.6;font-size:14px" data-i18n="mm.faq2.a">Минимум через 6 месяцев после родов и завершения грудного вскармливания. Лучше — через год, когда вес стабилизировался и гормональный фон восстановился.</p>
+      </details>
+      <details style="background:var(--canvas);border-radius:var(--r-card);padding:20px 24px">
+        <summary style="font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center" data-i18n="mm.faq3.q">Обязательно делать все три процедуры? <span>﹢</span></summary>
+        <p style="margin-top:12px;opacity:.7;line-height:1.6;font-size:14px" data-i18n="mm.faq3.a">Нет. Mommy Makeover — это концепция, а не фиксированный набор. Мы составляем план только из тех вмешательств, которые нужны именно вам.</p>
+      </details>
+      <details style="background:var(--canvas);border-radius:var(--r-card);padding:20px 24px">
+        <summary style="font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center" data-i18n="mm.faq4.q">Сколько длится восстановление? <span>﹢</span></summary>
+        <p style="margin-top:12px;opacity:.7;line-height:1.6;font-size:14px" data-i18n="mm.faq4.a">Активная фаза — 4–6 недель. К лёгкой нагрузке возвращаетесь через 6–8 недель. Финальный результат виден через 3–6 месяцев. Мы сопровождаем вас онлайн весь этот период.</p>
+      </details>
+      <details style="background:var(--canvas);border-radius:var(--r-card);padding:20px 24px">
+        <summary style="font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center" data-i18n="mm.faq5.q">Нужна ли помощь в период реабилитации? <span>﹢</span></summary>
+        <p style="margin-top:12px;opacity:.7;line-height:1.6;font-size:14px" data-i18n="mm.faq5.a">Первые 2 недели помощь с детьми крайне желательна — поднимать ребёнка нельзя. Мы рекомендуем организовать поддержку заранее и предоставляем подробный гайд для семьи.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONSULT FORM -->
+<section id="consult" class="section" style="background:linear-gradient(135deg,var(--slate),#1a2a35);color:var(--white)">
+  <div class="wrap" style="max-width:580px;margin:0 auto;text-align:center;position:relative">
+    <div class="ig-float-card" style="top:-20px;right:40px;left:auto">
+      <div class="ig-float-av" style="background:#8FA3B1">K</div>
+      <div class="ig-float-txt">
+        <span class="ig-float-name">@kate_transformed</span>
+        <span class="ig-float-msg" data-i18n="mm.cons.msg">Одно решение изменило всё 🌊</span>
+      </div>
+    </div>
+    <h2 style="font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;margin-bottom:12px" data-i18n="cons.h">Получить консультацию</h2>
+    <p style="opacity:.7;margin-bottom:32px" data-i18n="cons.sub">Ответим в течение 2 часов · Бесплатно</p>
+    <form style="display:flex;flex-direction:column;gap:14px" onsubmit="return false">
+      <input type="text" placeholder="Ваше имя" data-i18n-ph="form.name" style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--r-input);padding:14px 18px;color:var(--white);font-size:15px">
+      <input type="tel" placeholder="+7 / +77 / +380" style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:var(--r-input);padding:14px 18px;color:var(--white);font-size:15px">
+      <button type="submit" class="btn" style="width:100%;justify-content:center" data-i18n="form.send">Отправить заявку</button>
+    </form>
+  </div>
+</section>
 </main>
 
-<div id="site-footer"></div>
-<script src="../../assets/site.js"></script>
 <script src="../../assets/layout.js"></script>
 <script>
-injectLayout('../../', 'mommy-makeover')
-const extraRU = {
-  "nav.home":"Главная",
-  "hero.h1":"Mommy Makeover.",
-  "hero.tagline":"Маммопластика + абдоминопластика + липосакция в одну операцию. Одна анестезия, одно восстановление — и фигура до материнства.",
-  "hero.cta1":"Записаться на консультацию →","hero.cta2":"Частые вопросы",
-  "hero.stat1":"длительность<br>операции","hero.stat2":"грудь + живот<br>+ контур","hero.stat3":"реабилитация<br>основная",
-  "about.overline":"О программе","about.h2":"Одна операция —<br>всё тело.",
-  "about.p1":"Mommy Makeover — программа восстановления фигуры после беременности. Несколько процедур в один сеанс.",
-  "about.p2":"Классика: коррекция груди + абдоминопластика с диастазом + липосакция. Набор процедур индивидуален.",
-  "about.p3":"Условие: все запланированные беременности должны быть позади.",
-  "combo.overline":"Что входит","combo.h3":"Три направления. Одна операция.",
-  "combo.1.t":"Маммопластика / мастопексия","combo.1.d":"Восстановление объёма, формы и положения груди. Имплант, лифтинг или их комбинация.",
-  "combo.2.t":"Абдоминопластика","combo.2.d":"Устранение диастаза, удаление кожного «фартука», коррекция растяжек.",
-  "combo.3.t":"Липосакция","combo.3.d":"Точечная коррекция бёдер, боков, талии. Возможна пересадка жира.",
-  "timeline.overline":"Как это работает","timeline.h2":"Шаг за шагом<br>к себе прежней.",
-  "tl.s1.t":"Консультация","tl.s1.d":"Комплексная оценка всех зон. Индивидуальный план программы.",
-  "tl.s2.t":"3D-планирование","tl.s2.d":"Selara Mirror AI показывает изменения груди, живота и контура одновременно.",
-  "tl.s3.t":"Операция","tl.s3.d":"Общий наркоз. Команда хирургов. 3–6 часов.",
-  "tl.s4.t":"Восстановление","tl.s4.d":"Работа через 3–4 недели. Финальный результат к 3–6 месяцам. Lara AI каждый день.",
-  "faq.overline":"FAQ","faq.h2":"Частые вопросы.",
-  "faq.q1":"Почему за один раз?","faq.a1":"Одна анестезия, одно восстановление, экономия средств и времени. Безопасность при грамотном планировании сопоставима с раздельными операциями.",
-  "faq.q2":"Когда после родов?","faq.a2":"После кормления (3–6 мес), стабильный вес 6–12 месяцев. Идеально — не ранее 9–12 мес после последних родов.",
-  "faq.q3":"Обязательно все три процедуры?","faq.a3":"Нет. Программа строго индивидуальна. Только то, что нужно именно вам.",
-  "faq.q4":"Сколько длится восстановление?","faq.a4":"Активное — 4–6 недель. Работа через 3–4 нед. Спорт через 6–10 нед. Финал к 3–6 мес.",
-  "faq.q5":"Нужна ли помощь в реабилитации?","faq.a5":"Да, первые 2 недели помощь обязательна. Поднимать детей и делать резкие движения нельзя. Lara AI 24/7.",
-}
-const extraEN = {
-  "nav.home":"Home",
-  "hero.h1":"Mommy Makeover.",
-  "hero.tagline":"Mammoplasty + abdominoplasty + liposuction in one operation. One anaesthetic, one recovery — and your pre-baby figure.",
-  "hero.cta1":"Book a consultation →","hero.cta2":"FAQ",
-  "hero.stat1":"surgery<br>duration","hero.stat2":"breast + abdomen<br>+ contour","hero.stat3":"primary<br>recovery",
-  "about.overline":"About the programme","about.h2":"One operation —<br>the whole body.",
-  "about.p1":"Mommy Makeover is a figure restoration programme after pregnancy. Multiple procedures in a single session.",
-  "about.p2":"Classic combination: breast correction + abdominoplasty with diastasis repair + liposuction. Procedure mix is individual.",
-  "about.p3":"Prerequisite: all planned pregnancies must be complete.",
-  "combo.overline":"What's included","combo.h3":"Three areas. One operation.",
-  "combo.1.t":"Mammoplasty / mastopexy","combo.1.d":"Restore breast volume, shape and position after breastfeeding. Implant, lift, or combination.",
-  "combo.2.t":"Abdominoplasty","combo.2.d":"Diastasis repair, skin apron removal, lower-abdomen stretch mark correction.",
-  "combo.3.t":"Liposuction","combo.3.d":"Targeted correction of thighs, flanks, waist. Fat transfer option available.",
-  "timeline.overline":"How it works","timeline.h2":"Step by step<br>back to yourself.",
-  "tl.s1.t":"Consultation","tl.s1.d":"Comprehensive assessment of all zones. Individual programme plan.",
-  "tl.s2.t":"3D planning","tl.s2.d":"Selara Mirror AI shows breast, abdomen, and contour changes simultaneously.",
-  "tl.s3.t":"Surgery","tl.s3.d":"General anaesthesia. Surgical team. 3–6 hours.",
-  "tl.s4.t":"Recovery","tl.s4.d":"Work at 3–4 weeks. Final result at 3–6 months. Lara AI every day.",
-  "faq.overline":"FAQ","faq.h2":"Common questions.",
-  "faq.q1":"Why do it all at once?","faq.a1":"One anaesthetic, one recovery, cost savings. Safety with good planning is comparable to separate operations.",
-  "faq.q2":"When after childbirth?","faq.a2":"After breastfeeding (3–6 months); stable weight for 6–12 months. Ideally no sooner than 9–12 months after last birth.",
-  "faq.q3":"Are all three procedures mandatory?","faq.a3":"No. The programme is strictly individual — only what you need.",
-  "faq.q4":"How long is recovery?","faq.a4":"Active recovery 4–6 weeks. Work at 3–4 weeks. Sport at 6–10 weeks. Final result at 3–6 months.",
-  "faq.q5":"Is help needed during recovery?","faq.a5":"Yes, assistance essential for first 2 weeks. No lifting children or sudden movements. Lara AI 24/7.",
-}
-Object.assign(T.ru, extraRU)
-Object.assign(T.en, extraEN)
+const T={ru:{
+  "proc.badge":"SELARA | BODY",
+  "mm.h1":"Mommy Makeover",
+  "mm.sub":"Комплексное восстановление тела после родов за одну операцию. Грудь, живот и контур тела — возвращаем всё, что забрала беременность.",
+  "proc.duration":"длительность","proc.tech":"технология","proc.recovery":"восстановление",
+  "proc.cta":"Получить консультацию",
+  "mm.ig.msg":"Чувствую себя собой снова 🤍",
+  "ba.before":"до","ba.after":"после","ba.likes":"лайков",
+  "mm.ba1.cap":"Год после двух родов — и я снова я 🤍 Благодарю SELARA #mommymakeover",
+  "mm.ba2.cap":"Одна операция — три результата. Грудь, живот и талия 🌊 #SELARA #mommymakeover",
+  "ba.title":"Результаты наших пациентов","ba.sub":"реальные фото · без фильтров",
+  "proc.steps.title":"Как проходит операция",
+  "ig.tbilisi":"Тбилиси, Грузия",
+  "mm.step1":"01 / Консультация · Составляем персональный план: грудь, живот, зоны коррекции, объёмы",
+  "mm.step2":"02 / Подготовка · Комплексное обследование. Планируем последовательность процедур на операционном столе",
+  "mm.step3":"03 / Восстановление · 3–5 ночей в клинике. Персональный куратор. Регулярные проверки онлайн",
+  "mm.step4":"04 / Результат · Упругая грудь, плоский живот, стройный контур. Мамочка снова в форме 🤍🌊",
+  "mm.about.h":"Что такое Mommy Makeover",
+  "mm.about.p1":"Mommy Makeover — это комплекс пластических операций, направленных на восстановление тела после беременности и родов. Как правило, включает маммопластику или мастопексию, абдоминопластику и контурную пластику с липосакцией.",
+  "mm.about.p2":"Главное преимущество: всё за один наркоз, одно восстановление, один перелёт. SELARA разрабатывает индивидуальный комплекс под каждую пациентку — ни одного лишнего вмешательства, ни одного пропущенного.",
+  "mm.feat1.h":"Грудь + живот","mm.feat1.p":"Маммопластика или мастопексия + абдоминопластика. Базовый комплекс для восстановления после родов",
+  "mm.feat2.h":"Полный Mommy Makeover","mm.feat2.p":"Грудь + живот + контурная липосакция бёдер и поясницы. Полная трансформация силуэта",
+  "mm.feat3.h":"Индивидуальная программа","mm.feat3.p":"Составляем комплекс под вашу анатомию и цели. Только то, что нужно именно вам",
+  "faq.title":"Частые вопросы",
+  "mm.faq1.q":"Зачем всё за один раз?","mm.faq1.a":"Одна анестезия безопаснее двух. Одно восстановление вместо двух — меньше времени вне семьи. Один перелёт. Итоговый результат виден сразу, без ожидания между этапами.",
+  "mm.faq2.q":"Когда можно делать после родов?","mm.faq2.a":"Минимум через 6 месяцев после родов и завершения грудного вскармливания. Лучше — через год, когда вес стабилизировался и гормональный фон восстановился.",
+  "mm.faq3.q":"Обязательно делать все три процедуры?","mm.faq3.a":"Нет. Mommy Makeover — это концепция, а не фиксированный набор. Мы составляем план только из тех вмешательств, которые нужны именно вам.",
+  "mm.faq4.q":"Сколько длится восстановление?","mm.faq4.a":"Активная фаза — 4–6 недель. К лёгкой нагрузке возвращаетесь через 6–8 недель. Финальный результат виден через 3–6 месяцев. Мы сопровождаем вас онлайн весь этот период.",
+  "mm.faq5.q":"Нужна ли помощь в период реабилитации?","mm.faq5.a":"Первые 2 недели помощь с детьми крайне желательна — поднимать ребёнка нельзя. Мы рекомендуем организовать поддержку заранее и предоставляем подробный гайд для семьи.",
+  "cons.h":"Получить консультацию","cons.sub":"Ответим в течение 2 часов · Бесплатно",
+  "mm.cons.msg":"Одно решение изменило всё 🌊",
+  "form.name":"Ваше имя","form.send":"Отправить заявку"
+},en:{}};
+Object.assign(T.en,{
+  "proc.badge":"SELARA | BODY",
+  "mm.h1":"Mommy Makeover",
+  "mm.sub":"A complete post-pregnancy body restoration in one surgery. Breasts, abdomen, and body contour — we bring back everything pregnancy took.",
+  "proc.duration":"duration","proc.tech":"technology","proc.recovery":"recovery",
+  "proc.cta":"Get a Consultation",
+  "mm.ig.msg":"Feeling like myself again 🤍",
+  "ba.before":"before","ba.after":"after","ba.likes":"likes",
+  "mm.ba1.cap":"A year after two pregnancies — I'm me again 🤍 Thank you SELARA #mommymakeover",
+  "mm.ba2.cap":"One surgery — three results. Breasts, abdomen, and waist 🌊 #SELARA #mommymakeover",
+  "ba.title":"Patient Results","ba.sub":"real photos · no filters",
+  "proc.steps.title":"How the procedure works",
+  "ig.tbilisi":"Tbilisi, Georgia",
+  "mm.step1":"01 / Consultation · We build your personal plan: breasts, abdomen, correction zones, volumes",
+  "mm.step2":"02 / Preparation · Full medical assessment. We plan the surgical sequence on the operating table",
+  "mm.step3":"03 / Recovery · 3–5 nights in clinic. Personal coordinator. Regular online check-ins",
+  "mm.step4":"04 / Result · Lifted breasts, flat abdomen, defined contour. Mommy is back 🤍🌊",
+  "mm.about.h":"What is Mommy Makeover",
+  "mm.about.p1":"Mommy Makeover is a combination of plastic surgery procedures aimed at restoring the body after pregnancy and childbirth. It typically includes breast augmentation or lift, abdominoplasty, and contour liposuction.",
+  "mm.about.p2":"The key benefit: one anesthesia, one recovery, one flight. SELARA designs a custom package for each patient — nothing unnecessary, nothing missing.",
+  "mm.feat1.h":"Breasts + abdomen","mm.feat1.p":"Breast augmentation or lift + abdominoplasty. The core combination for post-pregnancy restoration",
+  "mm.feat2.h":"Full Mommy Makeover","mm.feat2.p":"Breasts + abdomen + contouring liposuction of hips and waist. Complete silhouette transformation",
+  "mm.feat3.h":"Custom program","mm.feat3.p":"We design a package for your anatomy and goals. Only what you actually need",
+  "faq.title":"FAQ",
+  "mm.faq1.q":"Why do everything at once?","mm.faq1.a":"One anesthesia is safer than two. One recovery instead of two — less time away from your family. One flight. Full results visible at once, no waiting between stages.",
+  "mm.faq2.q":"When can I have it after childbirth?","mm.faq2.a":"At least 6 months after delivery and completing breastfeeding. Ideally after one year, when weight is stable and hormones have normalized.",
+  "mm.faq3.q":"Do I need all three procedures?","mm.faq3.a":"No. Mommy Makeover is a concept, not a fixed package. We build a plan only from the procedures that are right for you.",
+  "mm.faq4.q":"How long is recovery?","mm.faq4.a":"Active phase: 4–6 weeks. Light activity resumes at 6–8 weeks. Final results visible at 3–6 months. We support you online throughout.",
+  "mm.faq5.q":"Do I need help during recovery?","mm.faq5.a":"For the first 2 weeks, help with children is strongly recommended — lifting a child is not allowed. We advise arranging support in advance and provide a detailed family guide.",
+  "cons.h":"Get a Consultation","cons.sub":"We reply within 2 hours · Free of charge",
+  "mm.cons.msg":"One decision changed everything 🌊",
+  "form.name":"Your name","form.send":"Send request"
+});
+injectLayout(document.getElementById('root'),'mommy-makeover');
+document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(T.ru[k])el.textContent=T.ru[k]});
 </script>
 </body>
 </html>

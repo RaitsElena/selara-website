@@ -11,11 +11,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/site.css">
-<style>
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-.about-grid img{width:100%;border-radius:var(--r-card);aspect-ratio:4/5;object-fit:cover;object-position:center top}
-@media(max-width:768px){.about-grid{grid-template-columns:1fr}}
-</style>
 </head>
 <body>
 
@@ -57,58 +52,135 @@
   </div>
 </section>
 
+<!-- ДО И ПОСЛЕ -->
+<section class="section" style="background:var(--surface)">
+  <div class="wrap">
+    <div style="text-align:center;margin-bottom:48px" data-r>
+      <p class="overline overline-cyan" style="margin-bottom:12px" data-i18n="ba.overline">До и после</p>
+      <h2 class="h2" data-i18n="ba.h2">Реальные результаты.<br>Реальные девушки.</h2>
+    </div>
+    <div class="ig-ba" data-r>
+      <div class="ig-ba-card">
+        <img src="../../before-face-clinic.webp" alt="До ринопластики" class="ig-ba-img">
+        <div class="ig-ba-label" data-i18n="ba.before">До</div>
+        <div class="ig-ba-tag">📍 SELARA Clinic, Тбилиси</div>
+      </div>
+      <div class="ig-ba-card">
+        <img src="../../after-face-life.webp" alt="После ринопластики" class="ig-ba-img">
+        <div class="ig-ba-label after" data-i18n="ba.after">После</div>
+        <div class="ig-ba-tag">📍 Dubai Marina</div>
+      </div>
+    </div>
+    <p class="body" style="text-align:center;margin-top:28px;color:var(--ink-60)" data-i18n="ba.note">Результат индивидуален. Финальный вид — через 6–12 месяцев.</p>
+  </div>
+</section>
+
+<!-- ПРОЦЕСС — INSTAGRAM ПОСТЫ -->
+<section class="section" style="background:var(--canvas)">
+  <div class="wrap">
+    <div style="text-align:center;margin-bottom:48px" data-r>
+      <p class="overline" style="margin-bottom:12px" data-i18n="proc.overline">Как это происходит</p>
+      <h2 class="h2" data-i18n="proc.h2">Путь от первого<br>звонка до Дубая.</h2>
+    </div>
+    <div class="ig-grid" data-r>
+
+      <!-- post 1 -->
+      <div class="ig-post">
+        <div class="ig-post-header">
+          <div class="ig-avatar">S</div>
+          <div>
+            <div class="ig-username">selara.clinic</div>
+            <div class="ig-location" data-i18n="ig.loc1">Tbilisi · Consultation</div>
+          </div>
+        </div>
+        <img src="../../process-consult.webp" alt="Консультация" class="ig-post-img">
+        <div class="ig-post-caption">
+          <span class="ig-post-likes">❤️ 847</span>
+          <p data-i18n="ig.cap1">Первый шаг — просто поговорить. Без обязательств, без давления. Хирург смотрит на анатомию, слушает желания и честно говорит, что реально.</p>
+          <p class="ig-hashtags">#ринопластика #selara #консультация</p>
+        </div>
+      </div>
+
+      <!-- post 2 -->
+      <div class="ig-post">
+        <div class="ig-post-header">
+          <div class="ig-avatar">S</div>
+          <div>
+            <div class="ig-username">selara.clinic</div>
+            <div class="ig-location" data-i18n="ig.loc2">Tbilisi · Pre-Op Day</div>
+          </div>
+        </div>
+        <img src="../../process-preop.webp" alt="Подготовка к операции" class="ig-post-img">
+        <div class="ig-post-caption">
+          <span class="ig-post-likes">❤️ 1.2k</span>
+          <p data-i18n="ig.cap2">День перед операцией. Анализы сданы, план согласован. Немного волнительно — но хирург показал 3D-симуляцию и теперь я точно знаю, каким будет результат.</p>
+          <p class="ig-hashtags">#предоперационно #3Dсимуляция #selaramirror</p>
+        </div>
+      </div>
+
+      <!-- post 3 -->
+      <div class="ig-post">
+        <div class="ig-post-header">
+          <div class="ig-avatar">S</div>
+          <div>
+            <div class="ig-username">selara.clinic</div>
+            <div class="ig-location" data-i18n="ig.loc3">Home · Recovery Week 2</div>
+          </div>
+        </div>
+        <img src="../../process-recovery.webp" alt="Восстановление" class="ig-post-img">
+        <div class="ig-post-caption">
+          <span class="ig-post-likes">❤️ 2.1k</span>
+          <p data-i18n="ig.cap3">Неделя 2. Лонгет снят, отёк почти ушёл 🫶 Lara AI проверяет каждый день — просто присылаю фото. Дома, в тепле, и уже видно контур.</p>
+          <p class="ig-hashtags">#восстановление #реабилитация #selara</p>
+        </div>
+      </div>
+
+      <!-- post 4 -->
+      <div class="ig-post">
+        <div class="ig-post-header">
+          <div class="ig-avatar">S</div>
+          <div>
+            <div class="ig-username">selara.clinic</div>
+            <div class="ig-location" data-i18n="ig.loc4">Dubai Marina · 3 months later</div>
+          </div>
+        </div>
+        <img src="../../after-face-life.webp" alt="Результат — Дубай" class="ig-post-img">
+        <div class="ig-post-caption">
+          <span class="ig-post-likes">❤️ 5.4k</span>
+          <p data-i18n="ig.cap4">3 месяца. Дубай. Не могу перестать фотографироваться ✨ Нос мечты — это реально. Спасибо @selara.clinic за каждый шаг этого пути.</p>
+          <p class="ig-hashtags">#результат #ринопластика #дубай #новаяя</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <!-- О ПРОЦЕДУРЕ -->
 <section class="section" style="background:var(--surface)">
   <div class="wrap">
-    <div class="about-grid">
-      <div data-rl>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start" data-r>
+      <div>
         <p class="overline" style="margin-bottom:14px" data-i18n="about.overline">О процедуре</p>
         <h2 class="h2" style="margin-bottom:24px" data-i18n="about.h2">Нос вашей мечты.<br>Без компромиссов.</h2>
         <p class="body-lg" style="margin-bottom:20px" data-i18n="about.p1">Ринопластика — одна из наиболее технически сложных операций в пластической хирургии. В SELARA мы используем как открытую, так и закрытую технику в зависимости от анатомии пациента и поставленных целей.</p>
         <p class="body" style="margin-bottom:20px" data-i18n="about.p2">Открытая ринопластика даёт хирургу максимальный доступ и точность. Закрытая — минимальные следы и более короткий период отёчности. Выбор техники обсуждается совместно на консультации с 3D-симуляцией.</p>
         <p class="body" data-i18n="about.p3">Selara Mirror AI строит трёхмерную модель результата на основе ваших фотографий ещё до подписания договора. Вы не угадываете — вы видите.</p>
       </div>
-      <div data-rr>
-        <img src="../../card-face.webp" alt="Ринопластика SELARA">
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- КАК ПРОХОДИТ ОПЕРАЦИЯ -->
-<section class="section" style="background:var(--canvas)">
-  <div class="wrap">
-    <div style="margin-bottom:52px" data-r>
-      <p class="overline" style="margin-bottom:14px" data-i18n="timeline.overline">Как это работает</p>
-      <h2 class="h2" data-i18n="timeline.h2">От первого звонка<br>до зеркала.</h2>
-    </div>
-    <div class="timeline" style="max-width:700px" data-r data-d="1">
-      <div class="tl-item">
-        <div class="tl-num">1</div>
-        <div>
-          <div class="tl-title" data-i18n="tl.s1.t">Консультация</div>
-          <p class="tl-desc" data-i18n="tl.s1.d">Онлайн или лично. Хирург изучает анатомию, выслушивает цели, отвечает на вопросы. Никаких обязательств.</p>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-num">2</div>
-        <div>
-          <div class="tl-title" data-i18n="tl.s2.t">Планирование и 3D-симуляция</div>
-          <p class="tl-desc" data-i18n="tl.s2.d">Selara Mirror AI строит модель носа на ваших фото. Вы видите результат в 3D и корректируете детали — высоту спинки, форму кончика, угол.</p>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-num">3</div>
-        <div>
-          <div class="tl-title" data-i18n="tl.s3.t">Операция</div>
-          <p class="tl-desc" data-i18n="tl.s3.d">Сертифицированная операционная, персональный анестезиолог, индивидуальный хирургический план. Общий наркоз или седация — по согласованию.</p>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-num">4</div>
-        <div>
-          <div class="tl-title" data-i18n="tl.s4.t">Восстановление</div>
-          <p class="tl-desc" data-i18n="tl.s4.d">Основная отёчность спадает через 2–3 недели. Финальный результат виден через 6–12 месяцев. Lara AI сопровождает вас 24/7, контрольные осмотры по протоколу.</p>
+      <div>
+        <div style="display:grid;gap:16px">
+          <div style="background:var(--canvas);border-radius:var(--r-card);padding:28px">
+            <div style="font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan);margin-bottom:8px" data-i18n="feat.t1">Открытая техника</div>
+            <p class="body" data-i18n="feat.d1">Максимальный доступ и точность. Идеально для сложных коррекций кончика носа и ревизионных операций.</p>
+          </div>
+          <div style="background:var(--canvas);border-radius:var(--r-card);padding:28px">
+            <div style="font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan);margin-bottom:8px" data-i18n="feat.t2">Закрытая техника</div>
+            <p class="body" data-i18n="feat.d2">Нет внешних разрезов. Более короткий период отёчности. Подходит для умеренных коррекций.</p>
+          </div>
+          <div style="background:var(--canvas);border-radius:var(--r-card);padding:28px">
+            <div style="font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan);margin-bottom:8px" data-i18n="feat.t3">Selara Mirror AI</div>
+            <p class="body" data-i18n="feat.d3">3D-симуляция результата по вашим фотографиям до операции. Вы видите и корректируете детали заранее.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -116,7 +188,7 @@
 </section>
 
 <!-- FAQ -->
-<section id="faq" class="section" style="background:var(--surface)">
+<section id="faq" class="section" style="background:var(--canvas)">
   <div class="wrap">
     <div style="margin-bottom:48px" data-r>
       <p class="overline" style="margin-bottom:14px" data-i18n="faq.overline">FAQ</p>
@@ -129,7 +201,7 @@
           Больно ли делать ринопластику?
           <svg viewBox="0 0 20 20"><line x1="10" y1="4" x2="10" y2="16"/><line x1="4" y1="10" x2="16" y2="10"/></svg>
         </div>
-        <div class="faq-a" data-i18n="faq.a1">Операция проходит под общим наркозом или глубокой седацией — боли во время процедуры нет. В первые 2–3 дня после операции возможен умеренный дискомфорт и давление в области носа, которые устраняются назначенными анальгетиками. Большинство пациентов описывают послеоперационный период как терпимый.</div>
+        <div class="faq-a" data-i18n="faq.a1">Операция проходит под общим наркозом или глубокой седацией — боли во время процедуры нет. В первые 2–3 дня после операции возможен умеренный дискомфорт, который устраняется назначенными анальгетиками. Большинство пациентов описывают послеоперационный период как терпимый.</div>
       </div>
 
       <div class="faq-item">
@@ -137,7 +209,7 @@
           Когда виден окончательный результат?
           <svg viewBox="0 0 20 20"><line x1="10" y1="4" x2="10" y2="16"/><line x1="4" y1="10" x2="16" y2="10"/></svg>
         </div>
-        <div class="faq-a" data-i18n="faq.a2">Основные синяки и отёки проходят за 2–3 недели. Нос приобретает 80% окончательной формы к 3-му месяцу. Финальный результат — через 6–12 месяцев, когда полностью уходит отёчность тканей. На консультации хирург покажет ожидаемую динамику по этапам.</div>
+        <div class="faq-a" data-i18n="faq.a2">Основные синяки и отёки проходят за 2–3 недели. Нос приобретает 80% окончательной формы к 3-му месяцу. Финальный результат виден через 6–12 месяцев, когда полностью уходит отёчность тканей.</div>
       </div>
 
       <div class="faq-item">
@@ -145,7 +217,7 @@
           Открытая или закрытая техника — что лучше?
           <svg viewBox="0 0 20 20"><line x1="10" y1="4" x2="10" y2="16"/><line x1="4" y1="10" x2="16" y2="10"/></svg>
         </div>
-        <div class="faq-a" data-i18n="faq.a3">Единственно «лучшей» техники нет — выбор зависит от вашей анатомии и целей. Открытая ринопластика предпочтительна при сложных деформациях, кончике носа и ревизионных операциях: хирург работает с полным доступом. Закрытая — подходит для умеренных коррекций с минимальными следами. Хирург SELARA порекомендует вариант после осмотра.</div>
+        <div class="faq-a" data-i18n="faq.a3">Единственно «лучшей» техники нет — выбор зависит от анатомии и целей. Открытая ринопластика предпочтительна при сложных деформациях и ревизионных операциях. Закрытая — подходит для умеренных коррекций с минимальными следами. Хирург SELARA порекомендует вариант после осмотра.</div>
       </div>
 
       <div class="faq-item">
@@ -153,7 +225,7 @@
           Будут ли заметные шрамы?
           <svg viewBox="0 0 20 20"><line x1="10" y1="4" x2="10" y2="16"/><line x1="4" y1="10" x2="16" y2="10"/></svg>
         </div>
-        <div class="faq-a" data-i18n="faq.a4">При закрытой технике разрезы находятся внутри носа — шрамов снаружи нет. При открытой технике небольшой разрез (около 4–5 мм) располагается в columella — переносице между ноздрями. Через 6–12 месяцев он становится практически незаметным. Хирурги SELARA используют деликатные швы и протокол рубцевания.</div>
+        <div class="faq-a" data-i18n="faq.a4">При закрытой технике разрезы находятся внутри носа — шрамов снаружи нет. При открытой технике небольшой разрез в columella через 6–12 месяцев становится практически незаметным.</div>
       </div>
 
       <div class="faq-item">
@@ -161,7 +233,7 @@
           Сколько стоит ринопластика в SELARA?
           <svg viewBox="0 0 20 20"><line x1="10" y1="4" x2="10" y2="16"/><line x1="4" y1="10" x2="16" y2="10"/></svg>
         </div>
-        <div class="faq-a" data-i18n="faq.a5">Стоимость зависит от сложности коррекции, выбранной техники и анестезии. Точная цифра формируется только после консультации с хирургом. Первая консультация в SELARA бесплатна. Запишитесь — и получите детальный план с указанием всех позиций.</div>
+        <div class="faq-a" data-i18n="faq.a5">Стоимость зависит от сложности коррекции, выбранной техники и анестезии. Точная цифра формируется только после консультации с хирургом. Первая консультация в SELARA бесплатна.</div>
       </div>
 
     </div>
@@ -173,7 +245,7 @@
   <div style="position:absolute;inset:0;background:url('../../consultation-room.webp') center/cover no-repeat;opacity:.12"></div>
   <div class="wrap" style="position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center">
     <div data-rl>
-      <p class="overline" style="color:var(--aqua);margin-bottom:14px" data-i18n="form.overline">Запись</p>
+      <p class="overline" style="color:var(--cyan);margin-bottom:14px" data-i18n="form.overline">Запись</p>
       <h2 class="h2" style="color:var(--white);margin-bottom:20px" data-i18n="form.h2">Начните<br>с разговора.</h2>
       <p class="body-lg" style="color:rgba(255,255,255,.65)" data-i18n="form.desc">Первая консультация — бесплатно.</p>
     </div>
@@ -212,22 +284,30 @@ const extraRU = {
   "hero.tagline":"Коррекция формы и функции носа. Открытая и закрытая техника. Selara Mirror AI — вы видите результат до операции.",
   "hero.cta1":"Записаться на консультацию →","hero.cta2":"Частые вопросы",
   "hero.stat1":"длительность<br>операции","hero.stat2":"реабилитация<br>основная","hero.stat3":"лет опыта<br>хирурга",
+  "ba.overline":"До и после","ba.h2":"Реальные результаты.<br>Реальные девушки.",
+  "ba.before":"До","ba.after":"После",
+  "ba.note":"Результат индивидуален. Финальный вид — через 6–12 месяцев.",
+  "proc.overline":"Как это происходит","proc.h2":"Путь от первого<br>звонка до Дубая.",
+  "ig.loc1":"Tbilisi · Consultation","ig.loc2":"Tbilisi · Pre-Op Day",
+  "ig.loc3":"Home · Recovery Week 2","ig.loc4":"Dubai Marina · 3 months later",
+  "ig.cap1":"Первый шаг — просто поговорить. Без обязательств, без давления. Хирург смотрит на анатомию, слушает желания и честно говорит, что реально.",
+  "ig.cap2":"День перед операцией. Анализы сданы, план согласован. Немного волнительно — но хирург показал 3D-симуляцию и теперь я точно знаю, каким будет результат.",
+  "ig.cap3":"Неделя 2. Лонгет снят, отёк почти ушёл 🫶 Lara AI проверяет каждый день — просто присылаю фото. Дома, в тепле, и уже видно контур.",
+  "ig.cap4":"3 месяца. Дубай. Не могу перестать фотографироваться ✨ Нос мечты — это реально. Спасибо @selara.clinic за каждый шаг этого пути.",
   "about.overline":"О процедуре",
   "about.h2":"Нос вашей мечты.<br>Без компромиссов.",
   "about.p1":"Ринопластика — одна из наиболее технически сложных операций в пластической хирургии. В SELARA мы используем как открытую, так и закрытую технику в зависимости от анатомии пациента и поставленных целей.",
   "about.p2":"Открытая ринопластика даёт хирургу максимальный доступ и точность. Закрытая — минимальные следы и более короткий период отёчности. Выбор техники обсуждается совместно на консультации с 3D-симуляцией.",
   "about.p3":"Selara Mirror AI строит трёхмерную модель результата на основе ваших фотографий ещё до подписания договора. Вы не угадываете — вы видите.",
-  "timeline.overline":"Как это работает","timeline.h2":"От первого звонка<br>до зеркала.",
-  "tl.s1.t":"Консультация","tl.s1.d":"Онлайн или лично. Хирург изучает анатомию, выслушивает цели, отвечает на вопросы. Никаких обязательств.",
-  "tl.s2.t":"Планирование и 3D-симуляция","tl.s2.d":"Selara Mirror AI строит модель носа на ваших фото. Вы видите результат в 3D и корректируете детали — высоту спинки, форму кончика, угол.",
-  "tl.s3.t":"Операция","tl.s3.d":"Сертифицированная операционная, персональный анестезиолог, индивидуальный хирургический план. Общий наркоз или седация — по согласованию.",
-  "tl.s4.t":"Восстановление","tl.s4.d":"Основная отёчность спадает через 2–3 недели. Финальный результат виден через 6–12 месяцев. Lara AI сопровождает вас 24/7, контрольные осмотры по протоколу.",
+  "feat.t1":"Открытая техника","feat.d1":"Максимальный доступ и точность. Идеально для сложных коррекций кончика носа и ревизионных операций.",
+  "feat.t2":"Закрытая техника","feat.d2":"Нет внешних разрезов. Более короткий период отёчности. Подходит для умеренных коррекций.",
+  "feat.t3":"Selara Mirror AI","feat.d3":"3D-симуляция результата по вашим фотографиям до операции. Вы видите и корректируете детали заранее.",
   "faq.overline":"FAQ","faq.h2":"Частые вопросы.",
-  "faq.q1":"Больно ли делать ринопластику?","faq.a1":"Операция проходит под общим наркозом или глубокой седацией — боли во время процедуры нет. В первые 2–3 дня после операции возможен умеренный дискомфорт и давление в области носа, которые устраняются назначенными анальгетиками.",
+  "faq.q1":"Больно ли делать ринопластику?","faq.a1":"Операция проходит под общим наркозом или глубокой седацией — боли во время процедуры нет. В первые 2–3 дня возможен умеренный дискомфорт, который устраняется назначенными анальгетиками.",
   "faq.q2":"Когда виден окончательный результат?","faq.a2":"Основные синяки и отёки проходят за 2–3 недели. Нос приобретает 80% окончательной формы к 3-му месяцу. Финальный результат — через 6–12 месяцев.",
   "faq.q3":"Открытая или закрытая техника — что лучше?","faq.a3":"Единственно «лучшей» техники нет — выбор зависит от анатомии и целей. Открытая предпочтительна при сложных деформациях, закрытая — для умеренных коррекций с минимальными следами.",
   "faq.q4":"Будут ли заметные шрамы?","faq.a4":"При закрытой технике разрезы внутри носа — шрамов снаружи нет. При открытой небольшой разрез в columella через 6–12 месяцев становится практически незаметным.",
-  "faq.q5":"Сколько стоит ринопластика в SELARA?","faq.a5":"Стоимость зависит от сложности коррекции и анестезии. Точная цифра формируется после консультации с хирургом. Первая консультация — бесплатна.",
+  "faq.q5":"Сколько стоит ринопластика в SELARA?","faq.a5":"Стоимость зависит от сложности коррекции и анестезии. Точная цифра формируется после консультации. Первая консультация — бесплатна.",
 }
 const extraEN = {
   "nav.home":"Home",
@@ -236,20 +316,28 @@ const extraEN = {
   "hero.tagline":"Correction of nose shape and function. Open and closed techniques. Selara Mirror AI — see your result before surgery.",
   "hero.cta1":"Book a consultation →","hero.cta2":"FAQ",
   "hero.stat1":"surgery<br>duration","hero.stat2":"primary<br>recovery","hero.stat3":"years surgeon<br>experience",
+  "ba.overline":"Before & After","ba.h2":"Real results.<br>Real women.",
+  "ba.before":"Before","ba.after":"After",
+  "ba.note":"Results are individual. Final appearance at 6–12 months.",
+  "proc.overline":"How it happens","proc.h2":"From first call<br>to Dubai.",
+  "ig.loc1":"Tbilisi · Consultation","ig.loc2":"Tbilisi · Pre-Op Day",
+  "ig.loc3":"Home · Recovery Week 2","ig.loc4":"Dubai Marina · 3 months later",
+  "ig.cap1":"First step — just a conversation. No obligations, no pressure. The surgeon looks at anatomy, listens to what you want, and is honest about what's realistic.",
+  "ig.cap2":"Day before surgery. Tests done, plan agreed. A little nervous — but the surgeon showed me the 3D simulation and now I know exactly what to expect.",
+  "ig.cap3":"Week 2. Cast off, swelling almost gone 🫶 Lara AI checks in every day — I just send a photo. Home, warm, and already seeing the shape.",
+  "ig.cap4":"3 months. Dubai. Can't stop taking photos ✨ Dream nose is real. Thank you @selara.clinic for every step of this journey.",
   "about.overline":"About the procedure",
   "about.h2":"The nose of your dreams.<br>No compromise.",
   "about.p1":"Rhinoplasty is one of the most technically demanding operations in plastic surgery. At SELARA we use both open and closed techniques depending on the patient's anatomy and goals.",
   "about.p2":"Open rhinoplasty gives the surgeon maximum access and precision. Closed rhinoplasty leaves no external marks and has a shorter swelling period. The technique is chosen collaboratively during the consultation with a 3D simulation.",
   "about.p3":"Selara Mirror AI builds a 3D model of the result from your photos before you sign anything. You don't guess — you see.",
-  "timeline.overline":"How it works","timeline.h2":"From first call<br>to mirror.",
-  "tl.s1.t":"Consultation","tl.s1.d":"Online or in person. The surgeon studies your anatomy, listens to your goals, answers questions. No obligations.",
-  "tl.s2.t":"Planning & 3D simulation","tl.s2.d":"Selara Mirror AI builds a nose model on your photos. You see the result in 3D and fine-tune the details.",
-  "tl.s3.t":"Surgery","tl.s3.d":"Certified operating theatre, personal anaesthesiologist, bespoke surgical plan. General anaesthesia or sedation by agreement.",
-  "tl.s4.t":"Recovery","tl.s4.d":"Primary swelling subsides in 2–3 weeks. Final result visible at 6–12 months. Lara AI with you 24/7.",
+  "feat.t1":"Open technique","feat.d1":"Maximum access and precision. Ideal for complex tip corrections and revision rhinoplasty.",
+  "feat.t2":"Closed technique","feat.d2":"No external incisions. Shorter swelling period. Suitable for moderate corrections.",
+  "feat.t3":"Selara Mirror AI","feat.d3":"3D simulation of your result from your own photos before surgery. See and fine-tune the details in advance.",
   "faq.overline":"FAQ","faq.h2":"Common questions.",
-  "faq.q1":"Is rhinoplasty painful?","faq.a1":"The operation is performed under general anaesthesia or deep sedation — no pain during the procedure. Mild discomfort and pressure in the first 2–3 days are managed with prescribed analgesics.",
+  "faq.q1":"Is rhinoplasty painful?","faq.a1":"The operation is performed under general anaesthesia or deep sedation — no pain during the procedure. Mild discomfort in the first 2–3 days is managed with prescribed analgesics.",
   "faq.q2":"When is the final result visible?","faq.a2":"Main bruising and swelling resolve in 2–3 weeks. The nose reaches 80% of its final shape by month 3. Full result at 6–12 months.",
-  "faq.q3":"Open or closed technique — which is better?","faq.a3":"There is no universally 'better' technique — the choice depends on anatomy and goals. Open rhinoplasty suits complex corrections; closed suits moderate changes with minimal marks.",
+  "faq.q3":"Open or closed technique — which is better?","faq.a3":"There is no universally 'better' technique — the choice depends on anatomy and goals. Open suits complex corrections; closed suits moderate changes with minimal marks.",
   "faq.q4":"Will there be visible scars?","faq.a4":"With the closed technique all incisions are inside the nose — no external scars. With the open technique, a tiny columellar incision becomes virtually invisible within 6–12 months.",
   "faq.q5":"How much does rhinoplasty cost at SELARA?","faq.a5":"Cost depends on the complexity of correction and anaesthesia. The exact figure is determined after consultation. First consultation is free.",
 }
