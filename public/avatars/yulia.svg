@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <clipPath id="circle-yulia">
+      <circle cx="60" cy="60" r="58"/>
+    </clipPath>
+    <radialGradient id="bg-yulia" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#E8F0FF"/>
+      <stop offset="100%" stop-color="#E8F0FF" stop-opacity="0.6"/>
+    </radialGradient>
+    <linearGradient id="skin-yulia" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD5B5"/>
+      <stop offset="100%" stop-color="#FFD5B5" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <circle cx="60" cy="60" r="60" fill="url(#bg-yulia)"/>
+  <g clip-path="url(#circle-yulia)">
+    <!-- Body/shoulders -->
+    <ellipse cx="60" cy="115" rx="40" ry="25" fill="#FFD5B5" opacity="0.9"/>
+    <!-- Neck -->
+    <rect x="52" y="80" width="16" height="20" rx="4" fill="url(#skin-yulia)"/>
+    <!-- Head -->
+    <ellipse cx="60" cy="62" rx="26" ry="30" fill="url(#skin-yulia)"/>
+    <!-- Hair -->
+    <ellipse cx="60" cy="42" rx="27" ry="20" fill="#7A4820"/>
+    <ellipse cx="60" cy="34" rx="24" ry="16" fill="#7A4820"/>
+    <!-- Side hair -->
+    <ellipse cx="35" cy="58" rx="10" ry="20" fill="#7A4820"/>
+    <ellipse cx="85" cy="58" rx="10" ry="20" fill="#7A4820"/>
+    <!-- Eyes -->
+    <ellipse cx="51" cy="62" rx="5" ry="4" fill="white"/>
+    <ellipse cx="51" cy="62" rx="3.5" ry="3" fill="#2D1B00"/>
+    <circle cx="52" cy="61" r="1" fill="white"/>
+    <ellipse cx="69" cy="62" rx="5" ry="4" fill="white"/>
+    <ellipse cx="69" cy="62" rx="3.5" ry="3" fill="#2D1B00"/>
+    <circle cx="70" cy="61" r="1" fill="white"/>
+    <!-- Eyebrows -->
+    <path d="M46 56 Q51 53 56 55" stroke="#7A4820" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M64 55 Q69 53 74 56" stroke="#7A4820" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- Nose -->
+    <path d="M60 66 Q57 73 59 75 Q60 76 61 75 Q63 73 60 66" fill="#FFD5B5" stroke="#7A4820" stroke-width="0.8" stroke-opacity="0.3"/>
+    <!-- Smile -->
+    <path d="M53 80 Q60 86 67 80" stroke="#7A4820" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-opacity="0.6"/>
+  </g>
+  <!-- Border ring with brand color -->
+  <circle cx="60" cy="60" r="58" fill="none" stroke="#3FCFE6" stroke-width="3" opacity="0.6"/>
+  <!-- Verified checkmark -->
+  <circle cx="97" cy="97" r="12" fill="#3FCFE6"/>
+  <path d="M91 97 L95 102 L103 93" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

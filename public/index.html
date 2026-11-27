@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SELARA PLASTIC — Новое тело и лицо от лучших хирургов.</title>
+<meta name="description" content="Клиника пластической хирургии в Тбилиси. Топ-хирурги, авторы методик. Selara Mirror AI+VR — видите результат до операции.">
+<link rel="icon" href="./favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════
+   DESIGN TOKENS — brandbook v1
+═══════════════════════════════ */
+:root {
+  --azure:  #00B8FF;
+  --aqua:   #3FCFE6;
+  --peach:  #FF8A68;
+  --ink:    #0B1B2B;
+  --sky:    #F4F8FB;
+  --night:  #05070B;
+  --muted:  #5B6B7C;
+  --line:   #DCE6EF;
+  --white:  #FFFFFF;
+  /* gradient "Свет кожи" */
+  --grad: linear-gradient(90deg, #00B8FF 0%, #3FCFE6 50%, #FF8A68 100%);
+  --grad-v: linear-gradient(160deg, #00B8FF 0%, #3FCFE6 55%, #FF8A68 100%);
+  /* text color for gradient use on light bg */
+  --azure-ink: #0070B8;
+  --font: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'JetBrains Mono', Menlo, monospace;
+  --max: 1440px;
+  --ease: cubic-bezier(.22,.61,.36,1);
+}
+
+/* ═══════════════════════════════
+   RESET & BASE
+═══════════════════════════════ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.6;
+  background: var(--sky);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; cursor: pointer; }
+
+/* ═══════════════════════════════
+   TYPOGRAPHY — brandbook strict
+   Inter Tight only, sentence case
+═══════════════════════════════ */
+.h1 {
+  font-family: var(--font);
+  font-size: clamp(40px, 4.8vw, 80px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -.025em;
+  color: var(--ink);
+}
+.h2 {
+  font-family: var(--font);
+  font-size: clamp(32px, 3.6vw, 60px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -.02em;
+  color: var(--ink);
+}
+.h3 {
+  font-family: var(--font);
+  font-size: clamp(20px, 1.8vw, 28px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -.015em;
+  color: var(--ink);
+}
+.body-lg { font-size: 18px; line-height: 1.65; color: var(--muted); }
+.body { font-size: 15px; line-height: 1.65; color: var(--muted); }
+/* JetBrains Mono — только для тегов/данных ИИ */
+.tag {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+/* Gradient "Свет кожи" — только для тэглайнов */
+.grad-text {
+  background: var(--grad);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+/* On light bg use ink-safe azure */
+.az { color: var(--azure-ink); }
+
+/* ═══════════════════════════════
+   GLASS
+═══════════════════════════════ */
+.glass {
+  background: rgba(255,255,255,.15);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,.3);
+}
+.glass-dark {
+  background: rgba(5,7,11,.5);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255,255,255,.08);
+}
+
+/* ═══════════════════════════════
+   LAYOUT
+═══════════════════════════════ */
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 56px; }
+.section { padding: 112px 0; }
+
+/* ═══════════════════════════════
+   SCROLL REVEAL
+═══════════════════════════════ */
+[data-r] { opacity: 0; transform: translateY(24px); transition: opacity .65s var(--ease), transform .65s var(--ease); }
+[data-rl] { opacity: 0; transform: translateX(-32px); transition: opacity .65s var(--ease), transform .65s var(--ease); }
+[data-rr] { opacity: 0; transform: translateX(32px); transition: opacity .65s var(--ease), transform .65s var(--ease); }
+[data-r].on, [data-rl].on, [data-rr].on { opacity: 1; transform: none; }
+[data-d="1"] { transition-delay: .1s; }
+[data-d="2"] { transition-delay: .2s; }
+[data-d="3"] { transition-delay: .3s; }
+[data-d="4"] { transition-delay: .4s; }
+
+/* ═══════════════════════════════
+   BUTTONS
+═══════════════════════════════ */
+.btn-az {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--azure);
+  color: var(--white);
+  border: 0; border-radius: 100px;
+  padding: 15px 28px;
+  font-size: 14px; font-weight: 600;
+  transition: background .2s, transform .15s;
+  white-space: nowrap;
+}
+.btn-az:hover { background: #0099d4; transform: translateY(-1px); }
+.btn-outline {
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 1.5px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  border-radius: 100px; padding: 14px 24px;
+  font-size: 13px; font-weight: 500;
+  transition: border-color .2s, color .2s;
+}
+.btn-outline:hover { border-color: var(--azure); color: var(--azure-ink); }
+.btn-ink {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--ink); color: var(--white);
+  border: 0; border-radius: 6px;
+  padding: 15px 26px;
+  font-size: 14px; font-weight: 500;
+  transition: background .2s, transform .15s;
+}
+.btn-ink:hover { background: #1a3045; transform: translateY(-1px); }
+.arr { color: var(--azure); }
+
+/* ═══════════════════════════════
+   HEADER
+═══════════════════════════════ */
+header {
+  position: sticky; top: 0; z-index: 100;
+  height: 80px;
+  background: rgba(244,248,251,.9);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-bottom: 1px solid var(--line);
+  transition: box-shadow .3s;
+}
+header.scrolled { box-shadow: 0 4px 32px rgba(11,27,43,.08); }
+.nav { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.logo-img { height: 38px; width: auto; display: block; }
+.nav-links { display: flex; align-items: center; gap: 36px; }
+.nav-links a { font-size: 14px; font-weight: 400; color: var(--muted); transition: color .2s; }
+.nav-links a:hover { color: var(--ink); }
+.nav-right { display: flex; align-items: center; gap: 10px; }
+.city-btn {
+  border: 1.5px solid var(--line); background: transparent;
+  border-radius: 100px; padding: 10px 18px;
+  font-size: 13px; color: var(--muted);
+  transition: border-color .2s, color .2s;
+}
+.city-btn:hover { border-color: var(--azure); color: var(--azure-ink); }
+
+/* ═══════════════════════════════
+   HERO — строго как на странице 10 брендбука
+   Светлый фон слева, фото справа полное тело
+═══════════════════════════════ */
+#hero {
+  min-height: calc(100vh - 80px);
+  display: grid;
+  grid-template-columns: 46% 54%;
+  background: var(--sky);
+  overflow: hidden;
+}
+/* Left text panel */
+.hero-left {
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 72px 48px 72px 56px;
+  position: relative; z-index: 2;
+}
+.hero-eyebrow {
+  display: flex; align-items: center; gap: 10px;
+  margin-bottom: 32px;
+}
+.hero-eyebrow .dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--azure); flex-shrink: 0;
+}
+.hero-h1 { margin-bottom: 16px; }
+/* Тэглайн в градиенте — строго по брендбуку */
+.hero-tagline {
+  font-size: clamp(18px, 1.6vw, 24px);
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 28px;
+  letter-spacing: -.015em;
+}
+.hero-desc { max-width: 440px; margin-bottom: 40px; font-size: 17px; line-height: 1.7; color: var(--muted); }
+.hero-actions { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-bottom: 56px; }
+/* Stats row */
+.hero-stats { display: flex; gap: 0; padding-top: 32px; border-top: 1px solid var(--line); }
+.hstat { padding: 0 36px 0 0; }
+.hstat + .hstat { padding-left: 36px; border-left: 1px solid var(--line); }
+.hstat-num {
+  font-size: 26px; font-weight: 600; letter-spacing: -.04em;
+  display: block; margin-bottom: 6px; color: var(--ink);
+}
+.hstat-num .u { color: var(--azure-ink); }
+.hstat-label { font-size: 11px; color: var(--muted); line-height: 1.4; }
+
+/* Right: photo full body */
+.hero-right {
+  position: relative; overflow: hidden;
+  background: var(--sky);
+}
+/* Gradient background behind photo like brandbook page 10 */
+.hero-right::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, #E8F6FC 0%, #F4F8FB 40%, #FCEEE9 100%);
+  z-index: 0;
+}
+/* AFTER — full portrait, no crop, center aligned */
+.hero-photo {
+  position: absolute; inset: 0; z-index: 1;
+  background: url('./after.webp') center center / auto 100% no-repeat;
+}
+/* Soft left fade to blend with text panel */
+.hero-photo::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, var(--sky) 0%, rgba(244,248,251,.4) 20%, transparent 50%);
+}
+/* ПОСЛЕ badge */
+.badge-after {
+  position: absolute; top: 24px; right: 24px; z-index: 10;
+  padding: 8px 18px; border-radius: 100px;
+  background: rgba(255,255,255,.85); backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,.8);
+  box-shadow: 0 4px 20px rgba(11,27,43,.08);
+}
+/* AI scan tag */
+.hero-ai-tag {
+  position: absolute; top: 24px; left: 24px; z-index: 10;
+  display: flex; align-items: center; gap: 8px;
+  padding: 9px 16px; border-radius: 100px;
+  background: rgba(0,184,255,.12); backdrop-filter: blur(16px);
+  border: 1px solid rgba(0,184,255,.25);
+}
+.pulse-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--azure);
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: .5; transform: scale(1.5); }
+}
+/* BEFORE mini — small card overlaid */
+.before-mini {
+  position: absolute; bottom: 32px; left: 24px; z-index: 10;
+  width: 148px; border-radius: 16px; overflow: hidden;
+  box-shadow: 0 12px 48px rgba(11,27,43,.2);
+  border: 2px solid rgba(255,255,255,.8);
+  transition: transform .3s var(--ease);
+}
+.before-mini:hover { transform: scale(1.04); }
+.before-mini-img {
+  width: 100%; aspect-ratio: 2/3;
+  background: url('./before.webp') center top / auto 100% no-repeat;
+  background-color: #c5d8e0;
+}
+.before-mini-label {
+  background: rgba(255,255,255,.92);
+  padding: 7px 12px;
+  text-align: center;
+}
+/* Progress arrow */
+.hero-progress {
+  position: absolute; bottom: 90px; left: 180px; z-index: 10;
+  display: flex; align-items: center; gap: 8px;
+}
+.prog-line {
+  width: 48px; height: 1px;
+  background: linear-gradient(90deg, var(--azure), transparent);
+}
+
+/* ═══════════════════════════════
+   TRUST BAR
+═══════════════════════════════ */
+.trust {
+  background: var(--white);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.trust-grid {
+  display: grid; grid-template-columns: repeat(4,1fr);
+}
+.trust-item {
+  padding: 28px 32px;
+  border-right: 1px solid var(--line);
+}
+.trust-item:first-child { padding-left: 0; }
+.trust-item:last-child { border-right: 0; }
+.trust-tag { color: var(--azure-ink); display: block; margin-bottom: 8px; }
+.trust-title { font-weight: 600; font-size: 15px; margin-bottom: 6px; }
+.trust-desc { font-size: 13px; line-height: 1.6; color: var(--muted); }
+
+/* ═══════════════════════════════
+   FORMULA — dark section как в брендбуке стр. 3
+═══════════════════════════════ */
+#formula { background: var(--night); padding: 112px 0; }
+.formula-eyebrow { color: var(--azure); display: block; margin-bottom: 20px; }
+.formula-h2 { color: var(--white); margin-bottom: 56px; }
+.formula-tagline { color: var(--azure); font-size: 20px; font-weight: 500; display: block; margin-bottom: 56px; }
+.formula-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
+.formula-card {
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 20px;
+  padding: 36px 28px;
+  background: rgba(255,255,255,.03);
+  transition: background .3s, border-color .3s, transform .3s var(--ease);
+  position: relative; overflow: hidden;
+}
+.formula-card::before {
+  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--grad); opacity: 0; transition: opacity .3s;
+}
+.formula-card:hover { background: rgba(0,184,255,.05); border-color: rgba(0,184,255,.2); transform: translateY(-4px); }
+.formula-card:hover::before { opacity: 1; }
+.f-num {
+  font-size: 44px; font-weight: 700; line-height: 1;
+  letter-spacing: -.04em; margin-bottom: 12px;
+  background: var(--grad); -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; background-clip: text;
+}
+.f-en { color: var(--azure); display: block; margin-bottom: 16px; }
+.f-title { font-size: 17px; font-weight: 600; color: var(--white); margin-bottom: 12px; line-height: 1.3; letter-spacing: -.01em; }
+.f-desc { font-size: 13px; line-height: 1.65; color: rgba(255,255,255,.5); }
+.formula-bottom { margin-top: 56px; padding-top: 40px; border-top: 1px solid rgba(255,255,255,.08); }
+.formula-bottom p { font-size: 17px; color: rgba(255,255,255,.45); line-height: 1.6; }
+.formula-bottom strong { background: var(--grad); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+/* ═══════════════════════════════
+   DIRECTIONS — After big / Before mini
+═══════════════════════════════ */
+#directions { background: var(--white); padding: 112px 0; }
+.section-eyebrow { color: var(--azure-ink); display: block; margin-bottom: 16px; }
+.section-head { margin-bottom: 48px; }
+.dir-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+.dir-tab {
+  border: 1.5px solid var(--line); background: transparent;
+  padding: 10px 22px; border-radius: 100px;
+  font-size: 13px; font-weight: 500; color: var(--muted);
+  transition: all .2s;
+}
+.dir-tab.active, .dir-tab:hover { background: var(--ink); color: var(--white); border-color: var(--ink); }
+.dir-head-wrap { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 40px; gap: 24px; flex-wrap: wrap; }
+.cases { display: grid; grid-template-columns: 1.3fr .88fr .88fr; gap: 16px; }
+.case {
+  position: relative; overflow: hidden;
+  border-radius: 18px; cursor: pointer;
+  min-height: 500px; background: #c5d6dd;
+}
+.case.large { min-height: 560px; }
+/* AFTER — full background */
+.case-after-bg {
+  position: absolute; inset: 0;
+  background: url('./after.webp') center center / auto 100% no-repeat;
+  background-color: #c5d6dd;
+  transition: transform .6s var(--ease);
+}
+.case:hover .case-after-bg { transform: scale(1.04); }
+.case-shade {
+  position: absolute; inset: 0; z-index: 2;
+  background: linear-gradient(to bottom, rgba(5,7,11,.1) 0%, transparent 40%, rgba(5,7,11,.75) 100%);
+}
+/* BEFORE mini */
+.case-before-mini {
+  position: absolute; top: 18px; left: 18px; z-index: 5;
+  width: 80px; border-radius: 12px; overflow: hidden;
+  border: 2px solid rgba(255,255,255,.5);
+  box-shadow: 0 4px 20px rgba(0,0,0,.3);
+  transition: transform .3s;
+}
+.case:hover .case-before-mini { transform: scale(1.06); }
+.case-before-img {
+  width: 100%; aspect-ratio: 2/3;
+  background: url('./before.webp') center top / auto 100% no-repeat;
+  background-color: #bdd0d8;
+}
+.case-before-label {
+  background: rgba(0,0,0,.55); backdrop-filter: blur(6px);
+  padding: 4px 0; text-align: center;
+  color: rgba(255,255,255,.8);
+}
+/* After badge */
+.case-after-badge {
+  position: absolute; top: 18px; right: 18px; z-index: 5;
+  padding: 6px 14px; border-radius: 100px;
+  background: rgba(255,255,255,.18); backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,.3);
+  color: white;
+}
+/* Progress arrow on hover */
+.case-progress {
+  position: absolute; top: 60px; left: 108px; z-index: 5;
+  display: flex; align-items: center; gap: 6px;
+  opacity: 0; transition: opacity .3s;
+}
+.case:hover .case-progress { opacity: 1; }
+.case-progress-pill {
+  background: rgba(0,184,255,.3); backdrop-filter: blur(10px);
+  border: 1px solid rgba(0,184,255,.4); border-radius: 100px;
+  padding: 4px 10px; color: white;
+}
+.case-info {
+  position: absolute; bottom: 0; left: 0; right: 0; z-index: 5;
+  padding: 24px; display: flex; align-items: flex-end; justify-content: space-between;
+}
+.case-cat { color: rgba(255,255,255,.6); display: block; margin-bottom: 6px; }
+.case-title { font-size: clamp(18px, 2vw, 24px); font-weight: 600; color: var(--white); letter-spacing: -.02em; line-height: 1.1; }
+.case-arr {
+  width: 42px; height: 42px; border-radius: 50%; flex-shrink: 0;
+  background: rgba(255,255,255,.12); backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,.25);
+  display: flex; align-items: center; justify-content: center;
+  color: white; font-size: 18px; transition: background .2s;
+}
+.case:hover .case-arr { background: var(--azure); border-color: var(--azure); }
+.disclaimer { font-size: 11px; color: #aaa; line-height: 1.6; margin-top: 20px; }
+
+/* ═══════════════════════════════
+   MIRROR
+═══════════════════════════════ */
+#mirror { background: var(--night); padding: 112px 0; overflow: hidden; }
+.mirror-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.mirror-eyebrow { color: var(--aqua); display: block; margin-bottom: 20px; }
+.mirror-h2 { color: var(--white); margin-bottom: 24px; }
+.mirror-tagline { font-size: 20px; font-weight: 500; display: block; margin-bottom: 24px; }
+.mirror-desc { color: rgba(255,255,255,.6); font-size: 16px; line-height: 1.75; max-width: 460px; margin-bottom: 10px; }
+.mirror-note { font-size: 12px; color: rgba(255,255,255,.3); line-height: 1.6; margin-bottom: 36px; }
+.btn-white {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--white); color: var(--ink);
+  border: 0; border-radius: 100px; padding: 15px 28px;
+  font-size: 14px; font-weight: 500;
+  transition: background .2s, transform .15s;
+}
+.btn-white:hover { background: var(--sky); transform: translateY(-1px); }
+/* Mirror B/A slider */
+.mirror-visual {
+  position: relative; border-radius: 20px; overflow: hidden;
+  aspect-ratio: 4/5; background: #0d2030;
+  box-shadow: 0 32px 80px rgba(0,0,0,.5);
+}
+.m-after { position: absolute; inset: 0; background: url('./after.webp') center center / auto 100% no-repeat; background-color: #0d2030; }
+.m-before {
+  position: absolute; inset: 0;
+  background: url('./before.webp') center center / auto 100% no-repeat; background-color: #0d2030;
+  clip-path: inset(0 55% 0 0);
+}
+.m-div { position: absolute; top: 0; bottom: 0; left: 45%; width: 2px; background: var(--azure); box-shadow: 0 0 20px var(--azure); z-index: 4; pointer-events: none; }
+.m-handle {
+  position: absolute; top: 50%; left: 45%; z-index: 5;
+  transform: translate(-50%,-50%);
+  width: 46px; height: 46px; border-radius: 50%;
+  background: var(--azure); box-shadow: 0 0 28px rgba(0,184,255,.6);
+  display: flex; align-items: center; justify-content: center;
+  cursor: ew-resize; transition: transform .15s;
+}
+.m-handle:hover { transform: translate(-50%,-50%) scale(1.1); }
+.m-handle svg { width: 18px; height: 18px; }
+.m-labels { position: absolute; bottom: 20px; left: 0; right: 0; z-index: 6; display: flex; justify-content: space-between; padding: 0 20px; }
+.m-label {
+  background: rgba(0,0,0,.45); backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,.2); border-radius: 100px;
+  padding: 7px 14px; color: white;
+}
+.m-ai-card {
+  position: absolute; top: 20px; left: 20px; z-index: 6;
+  padding: 12px 16px; border-radius: 12px;
+  background: rgba(0,184,255,.12); backdrop-filter: blur(16px);
+  border: 1px solid rgba(0,184,255,.2);
+}
+.m-ai-title { color: var(--azure); display: block; margin-bottom: 2px; }
+.m-ai-val { font-family: var(--font); font-size: 15px; font-weight: 600; color: var(--white); letter-spacing: -.01em; }
+
+/* ═══════════════════════════════
+   STATS
+═══════════════════════════════ */
+.stats { background: var(--ink); padding: 72px 0; }
+.stats-grid { display: grid; grid-template-columns: repeat(4,1fr); }
+.stat-item { text-align: center; padding: 0 24px; border-right: 1px solid rgba(255,255,255,.08); }
+.stat-item:last-child { border-right: 0; }
+.stat-num {
+  font-size: clamp(36px, 4vw, 56px); font-weight: 600;
+  letter-spacing: -.04em; display: block; margin-bottom: 6px;
+  background: var(--grad); -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; background-clip: text;
+}
+.stat-label { color: rgba(255,255,255,.4); display: block; margin-top: 4px; }
+.stat-label-ru { font-size: 13px; color: rgba(255,255,255,.65); display: block; margin-top: 4px; }
+
+/* ═══════════════════════════════
+   REVIEWS
+═══════════════════════════════ */
+#reviews { background: var(--sky); padding: 112px 0; overflow: hidden; }
+.reviews-top { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 48px; gap: 24px; flex-wrap: wrap; }
+.trusted-pill {
+  display: flex; align-items: center; gap: 16px;
+  background: var(--white); border: 1px solid var(--line);
+  border-radius: 100px; padding: 12px 20px; flex-shrink: 0;
+}
+.trusted-avas { display: flex; }
+.trusted-avas img { width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--white); margin-right: -8px; object-fit: cover; }
+.trusted-num { font-size: 17px; font-weight: 600; letter-spacing: -.03em; }
+.trusted-sub { font-size: 11px; color: var(--muted); }
+.rev-track { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; -ms-overflow-style: none; scrollbar-width: none; padding-bottom: 4px; cursor: grab; }
+.rev-track::-webkit-scrollbar { display: none; }
+.rev-track.grabbing { cursor: grabbing; }
+.rev-card {
+  flex: 0 0 360px; scroll-snap-align: start;
+  background: var(--white); border: 1px solid var(--line);
+  border-radius: 18px; padding: 32px;
+  transition: transform .3s var(--ease), box-shadow .3s;
+}
+.rev-card:hover { transform: translateY(-4px); box-shadow: 0 16px 48px rgba(11,27,43,.08); }
+.rev-stars { color: var(--azure); font-size: 15px; letter-spacing: 2px; margin-bottom: 20px; }
+.rev-text { font-size: 15px; line-height: 1.75; color: var(--ink); margin-bottom: 24px; }
+.rev-author { display: flex; align-items: center; gap: 14px; }
+.rev-ava { width: 46px; height: 46px; border-radius: 50%; overflow: hidden; flex-shrink: 0; }
+.rev-ava img { width: 100%; height: 100%; object-fit: cover; }
+.rev-name { font-weight: 600; font-size: 14px; }
+.rev-meta { color: var(--muted); margin-top: 2px; }
+.rev-nav { display: flex; justify-content: center; gap: 8px; margin-top: 32px; }
+.rev-dot { width: 7px; height: 7px; border-radius: 50%; border: 0; background: var(--line); cursor: pointer; transition: all .2s; }
+.rev-dot.on { background: var(--azure); transform: scale(1.3); }
+
+/* ═══════════════════════════════
+   PROCESS
+═══════════════════════════════ */
+#process { background: var(--night); padding: 112px 0; }
+.process-h2 { color: var(--white); margin-bottom: 56px; }
+.process-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; }
+.p-card {
+  border: 1px solid rgba(255,255,255,.07); border-radius: 18px;
+  padding: 36px 28px; background: rgba(255,255,255,.02);
+  transition: background .3s, border-color .3s, transform .3s;
+}
+.p-card:hover { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.12); transform: translateY(-3px); }
+.p-num {
+  font-size: 44px; font-weight: 600; letter-spacing: -.04em; line-height: 1;
+  background: var(--grad); -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 20px;
+}
+.p-en { color: var(--azure); display: block; margin-bottom: 14px; }
+.p-title { font-size: 17px; font-weight: 600; color: var(--white); margin-bottom: 12px; letter-spacing: -.01em; line-height: 1.3; }
+.p-desc { font-size: 13px; color: rgba(255,255,255,.45); line-height: 1.65; }
+
+/* ═══════════════════════════════
+   CTA + FORM
+═══════════════════════════════ */
+#consult {
+  background: var(--sky);
+  padding: 112px 0;
+}
+.cta-panel { display: grid; grid-template-columns: 1.1fr .9fr; gap: 80px; align-items: start; }
+.cta-h2 { margin: 20px 0; }
+.cta-tagline { font-size: 20px; font-weight: 500; display: block; margin-bottom: 24px; }
+.cta-desc { font-size: 16px; line-height: 1.75; color: var(--muted); max-width: 420px; }
+/* Form */
+.form-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 20px; padding: 40px;
+  box-shadow: 0 8px 48px rgba(11,27,43,.07);
+}
+.form-title { font-size: 22px; font-weight: 600; letter-spacing: -.02em; margin-bottom: 28px; }
+.field { display: block; margin-bottom: 22px; }
+.field-label { display: block; margin-bottom: 8px; color: var(--muted); }
+.field input, .field select {
+  display: block; width: 100%;
+  border: 0; border-bottom: 1.5px solid var(--line);
+  background: transparent; padding: 12px 0;
+  color: var(--ink); font-size: 15px; font-family: var(--font);
+  outline: none; transition: border-color .2s;
+}
+.field input:focus, .field select:focus { border-color: var(--azure); }
+.field select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235B6B7C' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 4px center; appearance: none; }
+.form-btn { width: 100%; margin-top: 8px; justify-content: center; border-radius: 100px; }
+.form-note { font-size: 11px; color: var(--muted); line-height: 1.6; margin-top: 14px; }
+#formStatus { font-size: 13px; color: var(--azure-ink); margin-top: 12px; display: none; }
+
+/* ═══════════════════════════════
+   FOOTER
+═══════════════════════════════ */
+footer { background: var(--night); padding: 64px 0 48px; }
+.footer-top { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 48px; }
+.footer-logo-img { height: 34px; filter: brightness(0) invert(1); margin-bottom: 20px; display: block; }
+.footer-tagline { font-size: 13px; color: rgba(255,255,255,.4); line-height: 1.65; max-width: 260px; }
+.footer-col-title { color: rgba(255,255,255,.25); display: block; margin-bottom: 20px; }
+.footer-links { display: flex; flex-direction: column; gap: 12px; }
+.footer-links a { font-size: 13px; color: rgba(255,255,255,.5); transition: color .2s; }
+.footer-links a:hover { color: white; }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.07); padding-top: 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.footer-copy { font-size: 11px; color: rgba(255,255,255,.25); line-height: 1.65; }
+.footer-badges { display: flex; gap: 8px; }
+.fbadge { padding: 5px 12px; border: 1px solid rgba(255,255,255,.1); border-radius: 100px; color: rgba(255,255,255,.3); }
+
+/* ═══════════════════════════════
+   RESPONSIVE
+═══════════════════════════════ */
+@media (max-width: 1100px) {
+  .wrap { padding: 0 32px; }
+  #hero { grid-template-columns: 1fr 1fr; }
+  .hero-left { padding: 56px 32px 48px 32px; }
+  .formula-grid, .cases { grid-template-columns: 1fr 1fr; }
+  .cases .case:last-child { display: none; }
+  .mirror-grid { grid-template-columns: 1fr; gap: 48px; }
+  .cta-panel { grid-template-columns: 1fr; gap: 48px; }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .stats-grid { grid-template-columns: 1fr 1fr; }
+  .stat-item:nth-child(2) { border-right: 0; }
+  .stat-item:nth-child(3) { border-top: 1px solid rgba(255,255,255,.08); padding-top: 32px; margin-top: 32px; }
+  .stat-item:nth-child(4) { border-right: 0; border-top: 1px solid rgba(255,255,255,.08); padding-top: 32px; margin-top: 32px; }
+}
+@media (max-width: 760px) {
+  .wrap { padding: 0 20px; }
+  header { height: 64px; }
+  .logo-img { height: 30px; }
+  .nav-links { display: none; }
+  .city-btn { display: none; }
+  #hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-left { padding: 40px 20px 32px; }
+  .hero-right { min-height: 85vw; }
+  .before-mini { width: 110px; }
+  .trust-grid { grid-template-columns: 1fr 1fr; }
+  .trust-item:nth-child(2) { border-right: 0; }
+  .trust-item:nth-child(3), .trust-item:nth-child(4) { border-top: 1px solid var(--line); }
+  .formula-grid, .cases, .process-grid { grid-template-columns: 1fr; }
+  .cases .case:last-child { display: flex; }
+  .rev-card { flex: 0 0 300px; }
+  .footer-top { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-r], [data-rl], [data-rr] { opacity: 1; transform: none; transition: none; }
+  html { scroll-behavior: auto; }
+}
+</style>
+</head>
+<body>
+
+<!-- ══ HEADER ══ -->
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#top" aria-label="Selara Plastic">
+      <img class="logo-img" src="./selara-plastic-logo-light-bg.png" alt="SELARA PLASTIC">
+    </a>
+    <nav class="nav-links">
+      <a href="#directions">Направления</a>
+      <a href="#mirror">Selara Mirror</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#process">Как это работает</a>
+    </nav>
+    <div class="nav-right">
+      <button class="city-btn" id="cityBtn">Тбилиси ⌄</button>
+      <a class="btn-ink" href="#consult">Консультация <span class="arr">↗</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ══ HERO — по брендбуку стр. 10 ══ -->
+<section id="hero">
+  <!-- Left text -->
+  <div class="hero-left" data-rl>
+    <div class="hero-eyebrow">
+      <span class="dot"></span>
+      <span class="tag" style="color:var(--azure-ink)">Топ-хирурги пластики · Тбилиси</span>
+    </div>
+    <!-- H1 — Inter Tight, тёмный, sentence case + точка -->
+    <h1 class="h1 hero-h1">
+      Новое тело и лицо<br>от лучших хирургов.
+    </h1>
+    <!-- Тэглайн в градиенте — строго по брендбуку -->
+    <p class="hero-tagline grad-text">ИИ проектирует. Хирурги создают.</p>
+    <!-- Технология -->
+    <p class="hero-desc">Увидьте себя новой — до операции.<br>Selara Mirror строит 3D-модель. Вы выбираете, зная что вас ждёт.</p>
+    <div class="hero-actions">
+      <!-- CTA как в брендбуке: азурь, таблетка -->
+      <a class="btn-az" href="#consult">Увидеть себя новой <span>→</span></a>
+      <a class="btn-outline" href="#reviews">112 K+ доверяют нам</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat">
+        <span class="hstat-num"><span class="u">AI</span> + VR</span>
+        <span class="hstat-label">Selara Mirror<br>визуализация</span>
+      </div>
+      <div class="hstat">
+        <span class="hstat-num">8<span class="u">+</span></span>
+        <span class="hstat-label">лет опыта<br>топ-хирургов</span>
+      </div>
+      <div class="hstat">
+        <span class="hstat-num">24<span class="u">/7</span></span>
+        <span class="hstat-label">Лара рядом<br>с вами</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right: AFTER full body + BEFORE mini -->
+  <div class="hero-right" data-rr>
+    <div class="hero-photo"></div>
+    <!-- AI scan tag -->
+    <div class="hero-ai-tag">
+      <span class="pulse-dot"></span>
+      <span class="tag" style="color:var(--azure);letter-spacing:.14em">Selara Mirror · AI Preview</span>
+    </div>
+    <!-- ПОСЛЕ badge -->
+    <div class="badge-after">
+      <span class="tag" style="color:var(--ink);letter-spacing:.14em">После / After</span>
+    </div>
+    <!-- BEFORE mini -->
+    <div class="before-mini">
+      <div class="before-mini-img"></div>
+      <div class="before-mini-label">
+        <span class="tag" style="color:var(--ink);letter-spacing:.12em;font-size:9px">До / Before</span>
+      </div>
+    </div>
+    <!-- Progress arrow -->
+    <div class="hero-progress">
+      <span class="tag" style="color:var(--muted);font-size:9px">до</span>
+      <div class="prog-line"></div>
+      <span class="tag" style="color:var(--azure);font-size:9px">после →</span>
+    </div>
+    <!-- AI note -->
+    <div style="position:absolute;bottom:32px;right:20px;z-index:10">
+      <div style="background:rgba(255,255,255,.85);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.8);border-radius:12px;padding:10px 14px;max-width:160px;box-shadow:0 4px 20px rgba(11,27,43,.08)">
+        <span class="tag" style="color:var(--muted);font-size:9px;letter-spacing:.1em;line-height:1.5;display:block">AI‑симуляция · не фотография реального результата</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TRUST ══ -->
+<div class="trust">
+  <div class="wrap">
+    <div class="trust-grid">
+      <div class="trust-item" data-r>
+        <span class="tag trust-tag" style="font-size:9px">No templates</span>
+        <div class="trust-title">Эстетика без шаблонов.</div>
+        <div class="trust-desc">Индивидуальная анатомия и натуральные пропорции.</div>
+      </div>
+      <div class="trust-item" data-r data-d="1">
+        <span class="tag trust-tag" style="font-size:9px">Surgeon decides</span>
+        <div class="trust-title">Хирург принимает решение.</div>
+        <div class="trust-desc">ИИ — инструмент для диалога, а не замена врача.</div>
+      </div>
+      <div class="trust-item" data-r data-d="2">
+        <span class="tag trust-tag" style="font-size:9px">Transparent plan</span>
+        <div class="trust-title">Прозрачный план.</div>
+        <div class="trust-desc">Показания, риски, реабилитация — всё открыто.</div>
+      </div>
+      <div class="trust-item" data-r data-d="3">
+        <span class="tag trust-tag" style="font-size:9px">Lara 24/7</span>
+        <div class="trust-title">Вы никогда не одна. С вами Лара.</div>
+        <div class="trust-desc">ИИ-спутница от первого вопроса до года после операции.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FORMULA — dark, like brandbook page 3 ══ -->
+<section id="formula">
+  <div class="wrap">
+    <span class="tag formula-eyebrow" style="font-size:10px">Формула Selara / How it works</span>
+    <h2 class="h2 formula-h2">ИИ проектирует.<br>Хирурги создают.</h2>
+    <div class="formula-grid">
+      <div class="formula-card" data-r>
+        <div class="f-num">01</div>
+        <span class="tag f-en" style="font-size:10px">ИИ проектирует / AI designs</span>
+        <div class="f-title">Selara Mirror строит 3D-модель.</div>
+        <p class="f-desc">С учётом вашего роста, веса, кожи, возраста и анатомии. Персональная — не шаблонная.</p>
+      </div>
+      <div class="formula-card" data-r data-d="1">
+        <div class="f-num">02</div>
+        <span class="tag f-en" style="font-size:10px">Вы проживаете / You experience</span>
+        <div class="f-title">Insta Preview и Future VR.</div>
+        <p class="f-desc">Видите себя в своей ленте. Проживаете день в новом теле. Всё — до любого решения.</p>
+      </div>
+      <div class="formula-card" data-r data-d="2">
+        <div class="f-num">03</div>
+        <span class="tag f-en" style="font-size:10px">Хирурги создают / Surgeons create</span>
+        <div class="f-title">Топ-хирурги, авторы методик.</div>
+        <p class="f-desc">Утверждают план и делают результат реальностью. Мастерство — в центре.</p>
+      </div>
+      <div class="formula-card" data-r data-d="3">
+        <div class="f-num">04</div>
+        <span class="tag f-en" style="font-size:10px">Лара рядом / Lara is with you</span>
+        <div class="f-title">ИИ-спутница 24/7.</div>
+        <p class="f-desc">От первого вопроса до года после операции. Живой врач по первому сигналу.</p>
+      </div>
+    </div>
+    <div class="formula-bottom" data-r>
+      <p>Мастерство хирурга — в центре. Технологии — чтобы <strong>увидеть и почувствовать будущее.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ DIRECTIONS ══ -->
+<section id="directions">
+  <div class="wrap">
+    <div class="dir-head-wrap">
+      <div data-rl>
+        <span class="tag section-eyebrow" style="font-size:10px">Направления / Directions</span>
+        <h2 class="h2">Красота — это ваша история.</h2>
+      </div>
+      <div class="dir-tabs" data-r>
+        <button class="dir-tab active" data-cat="all">Все</button>
+        <button class="dir-tab" data-cat="body">Тело</button>
+        <button class="dir-tab" data-cat="face">Лицо</button>
+        <button class="dir-tab" data-cat="post">После родов</button>
+      </div>
+    </div>
+    <div class="cases" id="dirGrid">
+      <a class="case large" href="#consult" data-cat="body" data-r>
+        <div class="case-after-bg"></div>
+        <div class="case-shade"></div>
+        <div class="case-before-mini">
+          <div class="case-before-img"></div>
+          <div class="case-before-label">
+            <span class="tag" style="font-size:8px;color:rgba(255,255,255,.8)">До / Before</span>
+          </div>
+        </div>
+        <div class="case-progress">
+          <span class="tag case-progress-pill" style="font-size:9px">→ После</span>
+        </div>
+        <div class="case-after-badge">
+          <span class="tag" style="font-size:9px">После / After</span>
+        </div>
+        <div class="case-info">
+          <div>
+            <span class="tag case-cat" style="font-size:9px">01 / Тело · Body</span>
+            <div class="case-title">Силуэт тела.</div>
+          </div>
+          <div class="case-arr">↗</div>
+        </div>
+      </a>
+      <a class="case" href="#consult" data-cat="face" data-r data-d="1" style="filter:saturate(.82) hue-rotate(5deg)">
+        <div class="case-after-bg"></div>
+        <div class="case-shade"></div>
+        <div class="case-before-mini">
+          <div class="case-before-img" style="filter:saturate(.7)"></div>
+          <div class="case-before-label">
+            <span class="tag" style="font-size:8px;color:rgba(255,255,255,.8)">До / Before</span>
+          </div>
+        </div>
+        <div class="case-progress">
+          <span class="tag case-progress-pill" style="font-size:9px">→ После</span>
+        </div>
+        <div class="case-after-badge">
+          <span class="tag" style="font-size:9px">После / After</span>
+        </div>
+        <div class="case-info">
+          <div>
+            <span class="tag case-cat" style="font-size:9px">02 / Лицо · Face</span>
+            <div class="case-title">Эстетика лица.</div>
+          </div>
+          <div class="case-arr">↗</div>
+        </div>
+      </a>
+      <a class="case" href="#consult" data-cat="post" data-r data-d="2" style="filter:saturate(.7) contrast(.93)">
+        <div class="case-after-bg"></div>
+        <div class="case-shade"></div>
+        <div class="case-before-mini">
+          <div class="case-before-img" style="filter:saturate(.5)"></div>
+          <div class="case-before-label">
+            <span class="tag" style="font-size:8px;color:rgba(255,255,255,.8)">До / Before</span>
+          </div>
+        </div>
+        <div class="case-progress">
+          <span class="tag case-progress-pill" style="font-size:9px">→ После</span>
+        </div>
+        <div class="case-after-badge">
+          <span class="tag" style="font-size:9px">После / After</span>
+        </div>
+        <div class="case-info">
+          <div>
+            <span class="tag case-cat" style="font-size:9px">03 / После родов · Postpartum</span>
+            <div class="case-title">Восстановление формы.</div>
+          </div>
+          <div class="case-arr">↗</div>
+        </div>
+      </a>
+    </div>
+    <p class="disclaimer">Изображения демонстрационные, не являются фотографиями пациентов. Реальная галерея до/после — только сертифицированные клинические фото с письменного согласия.</p>
+  </div>
+</section>
+
+<!-- ══ MIRROR ══ -->
+<section id="mirror">
+  <div class="wrap">
+    <div class="mirror-grid">
+      <div data-rl>
+        <span class="tag mirror-eyebrow" style="font-size:10px">Технология / Technology · Selara Mirror</span>
+        <h2 class="h2 mirror-h2">Увидьте себя новой —<br>до операции.</h2>
+        <span class="mirror-tagline grad-text">ИИ проектирует. Хирурги создают.</span>
+        <p class="mirror-desc">Selara Mirror строит 3D-модель будущего тела и лица с учётом анатомии. Insta Preview — вы в своей ленте. Future VR — целый день в новом теле.</p>
+        <p class="mirror-note">AI PREVIEW · симуляция — не гарантия результата. Фактический эффект зависит от анатомии, операции и восстановления.</p>
+        <button class="btn-white" onclick="document.querySelector('#consult').scrollIntoView({behavior:'smooth'})">
+          Узнать о технологии →
+        </button>
+      </div>
+      <div class="mirror-visual" id="mVis" data-rr>
+        <div class="m-after"></div>
+        <div class="m-before" id="mBefore"></div>
+        <div class="m-div" id="mDiv"></div>
+        <div class="m-handle" id="mHandle" aria-label="Перетащите для сравнения">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+            <path d="M9 18l-6-6 6-6M15 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="m-labels">
+          <div class="m-label"><span class="tag" style="font-size:9px">До / Before</span></div>
+          <div class="m-label"><span class="tag" style="font-size:9px">После / After</span></div>
+        </div>
+        <div class="m-ai-card">
+          <span class="tag m-ai-title" style="font-size:9px">Selara Mirror</span>
+          <span class="m-ai-val">AI + VR Preview</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ STATS ══ -->
+<div class="stats">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat-item" data-r>
+        <span class="stat-num">112K+</span>
+        <span class="tag stat-label" style="font-size:9px">Trusted users</span>
+        <span class="stat-label-ru">доверяют Selara</span>
+      </div>
+      <div class="stat-item" data-r data-d="1">
+        <span class="stat-num">98%</span>
+        <span class="tag stat-label" style="font-size:9px">Satisfaction</span>
+        <span class="stat-label-ru">удовлетворены результатом</span>
+      </div>
+      <div class="stat-item" data-r data-d="2">
+        <span class="stat-num">3500+</span>
+        <span class="tag stat-label" style="font-size:9px">Surgeries</span>
+        <span class="stat-label-ru">операций проведено</span>
+      </div>
+      <div class="stat-item" data-r data-d="3">
+        <span class="stat-num">24/7</span>
+        <span class="tag stat-label" style="font-size:9px">Lara is with you</span>
+        <span class="stat-label-ru">лара всегда рядом</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ REVIEWS ══ -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="reviews-top">
+      <div data-rl>
+        <span class="tag section-eyebrow" style="font-size:10px">Отзывы / Reviews</span>
+        <h2 class="h2">Они уже увидели.</h2>
+      </div>
+      <div class="trusted-pill" data-r>
+        <div class="trusted-avas">
+          <img src="./avatars/anna.svg" alt="">
+          <img src="./avatars/sofia.svg" alt="">
+          <img src="./avatars/leila.svg" alt="">
+          <img src="./avatars/marina.svg" alt="">
+          <img src="./avatars/yulia.svg" alt="">
+        </div>
+        <div>
+          <div class="trusted-num">112 K+</div>
+          <div class="tag trusted-sub" style="font-size:9px">Trusted Users</div>
+        </div>
+      </div>
+    </div>
+    <div class="rev-track" id="revTrack" data-r>
+      <div class="rev-card">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">«Боялась принимать решение вслепую. Selara Mirror показала возможный результат на консультации. Хирург объяснил реальные возможности — это дало уверенность.»</p>
+        <div class="rev-author">
+          <div class="rev-ava"><img src="./avatars/anna.svg" alt="Анна К."></div>
+          <div><div class="rev-name">Анна К.</div><div class="tag rev-meta" style="font-size:9px">Москва · Коррекция тела</div></div>
+        </div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">«VR-примерка — это что-то невероятное. Провела целый "день" в своём новом теле до операции. Хирурги — профессионалы высшего класса.»</p>
+        <div class="rev-author">
+          <div class="rev-ava"><img src="./avatars/sofia.svg" alt="София М."></div>
+          <div><div class="rev-name">София М.</div><div class="tag rev-meta" style="font-size:9px">Киев · Эстетика лица</div></div>
+        </div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">«После родов команда составила именно мой план — без лишних процедур. Лара отвечала на вопросы даже ночью. Вы никогда не одна. Это правда.»</p>
+        <div class="rev-author">
+          <div class="rev-ava"><img src="./avatars/leila.svg" alt="Лейла Г."></div>
+          <div><div class="rev-name">Лейла Г.</div><div class="tag rev-meta" style="font-size:9px">Дубай · После родов</div></div>
+        </div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">«Три клиники отказывали — здесь хирург взялся за сложный случай и сделал именно то, о чём мы договорились на 3D-модели. Результат превзошёл ожидания.»</p>
+        <div class="rev-author">
+          <div class="rev-ava"><img src="./avatars/marina.svg" alt="Марина Т."></div>
+          <div><div class="rev-name">Марина Т.</div><div class="tag rev-meta" style="font-size:9px">Алматы · Коррекция тела</div></div>
+        </div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">«Insta Preview до операции — видеть себя в своей ленте до принятия решения — это была магия. Восстановление прошло идеально, команда на связи каждый день.»</p>
+        <div class="rev-author">
+          <div class="rev-ava"><img src="./avatars/yulia.svg" alt="Юлия В."></div>
+          <div><div class="rev-name">Юлия В.</div><div class="tag rev-meta" style="font-size:9px">СПб · Эстетика лица</div></div>
+        </div>
+      </div>
+      <div class="rev-card">
+        <div class="rev-stars">★★★★★</div>
+        <p class="rev-text">«Здесь говорят правду. Хирург показал границы возможного на 3D-модели. Никаких обещаний, которые невозможно выполнить. Доверяю на 100%.»</p>
+        <div class="rev-author">
+          <div class="rev-ava"><img src="./avatars/anna.svg" alt="Нилуфар А."></div>
+          <div><div class="rev-name">Нилуфар А.</div><div class="tag rev-meta" style="font-size:9px">Ташкент · Коррекция тела</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="rev-nav" id="revNav"></div>
+  </div>
+</section>
+
+<!-- ══ PROCESS ══ -->
+<section id="process">
+  <div class="wrap">
+    <span class="tag" style="color:var(--azure);display:block;margin-bottom:20px;font-size:10px" data-r>Прозрачный путь / Your journey</span>
+    <h2 class="h2 process-h2" data-r>Решение начинается с доверия.</h2>
+    <div class="process-grid">
+      <div class="p-card" data-r>
+        <div class="p-num">01</div>
+        <span class="tag p-en" style="font-size:9px">Personal consultation</span>
+        <div class="p-title">Личная консультация.</div>
+        <p class="p-desc">Ваши цели, история здоровья, вопросы и ожидания. Без давления и шаблонов.</p>
+      </div>
+      <div class="p-card" data-r data-d="1">
+        <div class="p-num">02</div>
+        <span class="tag p-en" style="font-size:9px">3D plan with surgeon</span>
+        <div class="p-title">3D-план с хирургом.</div>
+        <p class="p-desc">Selara Mirror строит модель. Хирург объясняет возможности, риски и альтернативы.</p>
+      </div>
+      <div class="p-card" data-r data-d="2">
+        <div class="p-num">03</div>
+        <span class="tag p-en" style="font-size:9px">VR preview</span>
+        <div class="p-title">VR-примерка результата.</div>
+        <p class="p-desc">Insta Preview и Future VR — прожить день в новом теле до операции.</p>
+      </div>
+      <div class="p-card" data-r data-d="3">
+        <div class="p-num">04</div>
+        <span class="tag p-en" style="font-size:9px">Surgery & recovery</span>
+        <div class="p-title">Операция и восстановление.</div>
+        <p class="p-desc">Топ-хирурги создают результат. Лара рядом 24/7 — до года после операции.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA + FORM ══ -->
+<section id="consult">
+  <div class="wrap">
+    <div class="cta-panel">
+      <div data-rl>
+        <span class="tag section-eyebrow" style="font-size:10px">Первый шаг / Get started</span>
+        <h2 class="h2 cta-h2">Будущее начинается с диалога.</h2>
+        <span class="cta-tagline grad-text">ИИ проектирует. Хирурги создают.</span>
+        <p class="cta-desc">Расскажите, какой результат вас интересует. Мы назначим консультацию и покажем Selara Mirror в действии.</p>
+      </div>
+      <div data-rr>
+        <div class="form-card">
+          <div class="form-title">Запросить консультацию.</div>
+          <form id="leadForm">
+            <label class="field">
+              <span class="tag field-label" style="font-size:9px">Имя / Name</span>
+              <input name="name" placeholder="Как к вам обращаться" required>
+            </label>
+            <label class="field">
+              <span class="tag field-label" style="font-size:9px">Телефон / Phone</span>
+              <input name="phone" placeholder="+7 / +380 / +971..." required>
+            </label>
+            <label class="field">
+              <span class="tag field-label" style="font-size:9px">Что интересует / Interest</span>
+              <select name="interest">
+                <option value="">Выберите направление</option>
+                <option>Пластика груди</option>
+                <option>Коррекция тела</option>
+                <option>Пластика лица</option>
+                <option>Восстановление после родов</option>
+                <option>Selara Mirror — хочу увидеть результат</option>
+              </select>
+            </label>
+            <a class="btn-az form-btn" href="#" style="display:flex;justify-content:center;border-radius:100px;padding:15px" onclick="document.getElementById('leadForm').requestSubmit();return false">
+              Увидеть себя новой →
+            </a>
+            <p class="form-note">Демонстрационная форма. Для рабочего сайта нужна интеграция с CRM и согласие на обработку данных.</p>
+            <p id="formStatus"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <img class="footer-logo-img" src="./selara-plastic-logo-dark-bg.png" alt="SELARA PLASTIC">
+        <p class="footer-tagline">Клиника пластической хирургии в Тбилиси.<br>ИИ проектирует. Хирурги создают.</p>
+      </div>
+      <div>
+        <span class="tag footer-col-title" style="font-size:9px">Направления</span>
+        <div class="footer-links">
+          <a href="#directions">Коррекция тела</a>
+          <a href="#directions">Эстетика лица</a>
+          <a href="#directions">После родов</a>
+        </div>
+      </div>
+      <div>
+        <span class="tag footer-col-title" style="font-size:9px">Технология</span>
+        <div class="footer-links">
+          <a href="#mirror">Selara Mirror</a>
+          <a href="#mirror">Insta Preview</a>
+          <a href="#mirror">Future VR</a>
+        </div>
+      </div>
+      <div>
+        <span class="tag footer-col-title" style="font-size:9px">Связаться</span>
+        <div class="footer-links">
+          <a href="#consult">Консультация</a>
+          <a href="https://t.me/selara_plastic">Telegram</a>
+          <a href="#consult">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 SELARA PLASTIC — концептуальный сайт, не публичная оферта и не медицинская рекомендация. Лицензии и клинические данные подлежат верификации.</p>
+      <div class="footer-badges">
+        <span class="tag fbadge" style="font-size:9px">Tbilisi · GE</span>
+        <span class="tag fbadge" style="font-size:9px">AI + VR</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Scroll reveal */
+const io = new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('[data-r],[data-rl],[data-rr]').forEach(el=>io.observe(el));
+
+/* Header scroll */
+window.addEventListener('scroll',()=>{
+  document.getElementById('hdr').classList.toggle('scrolled',window.scrollY>20);
+},{passive:true});
+
+/* Mirror B/A slider */
+(function(){
+  const w=document.getElementById('mVis'),b=document.getElementById('mBefore'),d=document.getElementById('mDiv'),h=document.getElementById('mHandle');
+  if(!w)return;
+  let drag=false,pct=45;
+  function set(p){pct=Math.max(5,Math.min(95,p));b.style.clipPath=`inset(0 ${100-pct}% 0 0)`;d.style.left=pct+'%';h.style.left=pct+'%';}
+  function fromEv(e){const r=w.getBoundingClientRect();set(((e.touches?e.touches[0].clientX:e.clientX)-r.left)/r.width*100);}
+  h.addEventListener('mousedown',e=>{drag=true;e.preventDefault()});
+  h.addEventListener('touchstart',()=>drag=true,{passive:true});
+  window.addEventListener('mousemove',e=>{if(drag)fromEv(e)});
+  window.addEventListener('touchmove',e=>{if(drag)fromEv(e)},{passive:true});
+  window.addEventListener('mouseup',()=>drag=false);
+  window.addEventListener('touchend',()=>drag=false);
+  set(45);
+})();
+
+/* Direction tabs */
+document.querySelectorAll('.dir-tab').forEach(btn=>btn.addEventListener('click',()=>{
+  document.querySelectorAll('.dir-tab').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('#dirGrid .case').forEach(c=>{
+    c.style.display=btn.dataset.cat==='all'||c.dataset.cat===btn.dataset.cat?'':'none';
+  });
+}));
+
+/* Reviews drag & dots */
+(function(){
+  const track=document.getElementById('revTrack'),nav=document.getElementById('revNav');
+  if(!track||!nav)return;
+  const cards=[...track.querySelectorAll('.rev-card')];
+  cards.forEach((_,i)=>{const d=document.createElement('button');d.className='rev-dot'+(i===0?' on':'');d.addEventListener('click',()=>cards[i].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'}));nav.appendChild(d);});
+  let sx=0,ss=0,dragging=false;
+  track.addEventListener('mousedown',e=>{dragging=true;sx=e.pageX-track.offsetLeft;ss=track.scrollLeft;track.classList.add('grabbing')});
+  window.addEventListener('mouseup',()=>{dragging=false;track.classList.remove('grabbing')});
+  track.addEventListener('mousemove',e=>{if(!dragging)return;e.preventDefault();track.scrollLeft=ss-(e.pageX-track.offsetLeft-sx)});
+  track.addEventListener('scroll',()=>{const dots=nav.querySelectorAll('.rev-dot');let a=0,m=Infinity;cards.forEach((c,i)=>{const dist=Math.abs(c.getBoundingClientRect().left-track.getBoundingClientRect().left);if(dist<m){m=dist;a=i}});dots.forEach((d,i)=>d.classList.toggle('on',i===a));},{passive:true});
+})();
+
+/* City */
+document.getElementById('cityBtn')?.addEventListener('click',()=>{const c=prompt('Укажите город:','Тбилиси');if(c?.trim())document.getElementById('cityBtn').textContent=c.trim()+' ⌄';});
+
+/* Form */
+document.getElementById('leadForm')?.addEventListener('submit',e=>{e.preventDefault();const s=document.getElementById('formStatus');s.style.display='block';s.style.color='var(--azure-ink)';s.textContent='Запрос принят. Команда Selara свяжется с вами в течение 24 часов. (Демо)';});
+</script>
+</body>
+</html>
