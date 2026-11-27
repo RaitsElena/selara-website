@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Все процедуры | SELARA | PLASTIC</title>
+<meta name="description" content="Полный список процедур клиники SELARA | PLASTIC в Тбилиси: ринопластика, блефаропластика, лифтинг, маммопластика, липосакция, BBL, Mommy Makeover.">
+<link rel="canonical" href="https://selara.clinic/procedures/">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="breadcrumb" data-r>
+      <a href="../index.html" data-i18n="nav.home">Главная</a>
+      <span>/</span>
+      <em data-i18n="nav.procedures">Процедуры</em>
+    </nav>
+    <p class="overline" data-i18n="proc.overline">Процедуры</p>
+    <h1 class="h1" style="margin-top:14px" data-i18n="proc.hero.h1">Найдите свою процедуру.</h1>
+    <p class="body-lg" style="margin-top:18px;max-width:520px" data-i18n="proc.hero.desc">Девять операций — три специализации. Индивидуальный план, 3D-симуляция Selara Mirror AI, сопровождение на каждом этапе.</p>
+  </div>
+</section>
+
+<!-- FILTER + GRID -->
+<section class="section" style="background:var(--surface)">
+  <div class="wrap">
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:52px" data-r>
+      <button class="chip active" onclick="filterProc('all',this)"      data-i18n="proc.f.all">Все</button>
+      <button class="chip"        onclick="filterProc('face',this)"     data-i18n="proc.f.face">Лицо</button>
+      <button class="chip"        onclick="filterProc('bust',this)"     data-i18n="proc.f.bust">Грудь</button>
+      <button class="chip"        onclick="filterProc('body',this)"     data-i18n="proc.f.body">Тело</button>
+      <button class="chip"        onclick="filterProc('combined',this)" data-i18n="proc.f.combined">Комплексные</button>
+    </div>
+
+    <div class="proc-overview-grid" id="procGrid">
+
+      <!-- FACE -->
+      <a class="proc-ov-card" href="../procedures/rhinoplasty/" data-cat="face" data-r>
+        <img src="../card-face.webp" alt="Ринопластика" class="proc-ov-img">
+        <div class="proc-ov-body">
+          <div class="proc-ov-tag" data-i18n="proc.f.face">Лицо</div>
+          <div class="proc-ov-title" data-i18n="proc.rhino.title">Ринопластика</div>
+          <p class="proc-ov-sub" data-i18n="proc.rhino.sub">Коррекция формы и функции носа. Открытая и закрытая техника.</p>
+          <span class="proc-ov-cta" data-i18n="proc.cta">Подробнее →</span>
+        </div>
+      </a>
+
+      <a class="proc-ov-card" href="../procedures/blepharoplasty/" data-cat="face" data-r data-d="1">
+        <img src="../card-face.webp" alt="Блефаропластика" class="proc-ov-img">
+        <div class="proc-ov-body">
+          <div class="proc-ov-tag" data-i18n="proc.f.face">Лицо</div>
+          <div class="proc-ov-title" data-i18n="proc.bleph.title">Блефаропластика</div>
+          <p class="proc-ov-sub" data-i18n="proc.bleph.sub">Коррекция век — верхних и нижних. Возврат молодого взгляда.</p>
+          <span class="proc-ov-cta" data-i18n="proc.cta">Подробнее →</span>
+        </div>
+      </a>
+
+      <a class="proc-ov-card" href="../procedures/face-lift/" data-cat="face" data-r data-d="2">
+        <img src="../card-face.webp" alt="Лифтинг лица" class="proc-ov-img">
+        <div class="proc-ov-body">
+          <div class="proc-ov-tag" data-i18n="proc.f.face">Лицо</div>
+          <div class="proc-ov-title" data-i18n="proc.facelift.title">Лифтинг лица</div>
+          <p class="proc-ov-sub" data-i18n="proc.facelift.sub">SMAS-техника, мини-лифтинг, нити. Естественный результат.</p>
+          <span class="proc-ov-cta" data-i18n="proc.cta">Подробнее →</span>
+        </div>
+      </a>
+
+      <!-- BUST -->
+      <a class="proc-ov-card" href="../procedures/mammoplasty/" data-cat="bust" data-r>
+        <img src="../card-bust.webp" alt="Маммопластика" class="proc-ov-img">
+        <div class="proc-ov-body">
+          <div class="proc-ov-tag" data-i18n="proc.f.bust">Грудь</div>
+          <div class="proc-ov-title" data-i18n="proc.mammo.title">Маммопластика</div>
+          <p class="proc-ov-sub" data-i18n="proc.mammo.sub">Увеличение, уменьшение, восстановление симметрии.</p>
+          <span class="proc-ov-cta" data-i18n="proc.cta">Подробнее →</span>
+        </div>
+      </a>
+
+      <a class="proc-ov-card" href="../procedures/mastopexy/" data-cat="bust" data-r data-d="1">
+        <img src="../card-bust.webp" alt="Мастопексия" class="proc-ov-img">
+        <div class="proc-ov-body">
+          <div class="proc-ov-tag" data-i18n="proc.f.bust">Грудь</div>
+          <div class="proc-ov-title" data-i18n="proc.mastopexy.title">Мастопексия</div>
+          <p class="proc-ov-sub" data-i18n="proc.mastopexy.sub">Лифтинг груди — восстановление формы и положения.</p>
+          <span class="proc-ov-cta" data-i18n="proc.cta">Подробнее →</span>
+        </div>
+      </a>
+
+      <!-- BODY -->
+      <a class="proc-ov-card" href="../procedures/liposuction/" data-cat="body" data-r>
+        <img src="../card-body.webp" alt="Липосакция" class="proc-ov-img">
+        <div class="proc-ov-body">
+          <div class="proc-ov-tag" data-i18n="proc.f.body">Тело</div>
+          <div class="proc-ov-title" data-i18n="proc.lipo.title">Липосакция</div>
+          <p class="proc-ov-sub" data-i18n="proc.lipo.sub">VASER и лазерная липосакция — точечная коррекция контура.</p>
+          <span class="proc-ov-cta" data-i18n="proc.cta">Подробнее →</span>
+        </div>
+      </a>
+
+      <a class="proc-ov-card" href="../procedures/abdominoplasty/" data-cat="body" data-r data-d="1">
+        <img src="../card-body.webp" alt="Абдоминопластика" class="proc-ov-img">
+        <div class="proc-ov-body">
+          <div class="proc-ov-tag" data-i18n="proc.f.body">Тело</div>
+          <div class="proc-ov-title" data-i18n="proc.abdo.title">Абдоминопластика</div>
+          <p class="proc-ov-sub" data-i18n="proc.abdo.sub">Коррекция живота, устранение диастаза, восстановление фигуры.</p>
+          <span class="proc-ov-cta" data-i18n="proc.cta">Подробнее →</span>
+        </div>
+      </a>
+
+      <a class="proc-ov-card" href="../procedures/bbl/" data-cat="body" data-r data-d="2">
+        <img src="../card-body.webp" alt="Brazilian Butt Lift" class="proc-ov-img">
+        <div class="proc-ov-body">
+          <div class="proc-ov-tag" data-i18n="proc.f.body">Тело</div>
+          <div class="proc-ov-title" data-i18n="proc.bbl.title">Brazilian Butt Lift</div>
+          <p class="proc-ov-sub" data-i18n="proc.bbl.sub">Объём и форму — за счёт собственного жира. Натуральный результат.</p>
+          <span class="proc-ov-cta" data-i18n="proc.cta">Подробнее →</span>
+        </div>
+      </a>
+
+      <!-- COMBINED -->
+      <a class="proc-ov-card" href="../procedures/mommy-makeover/" data-cat="combined" data-r>
+        <img src="../card-body.webp" alt="Mommy Makeover" class="proc-ov-img">
+        <div class="proc-ov-body">
+          <div class="proc-ov-tag" data-i18n="proc.f.combined">Комплексные</div>
+          <div class="proc-ov-title" data-i18n="proc.mommy.title">Mommy Makeover</div>
+          <p class="proc-ov-sub" data-i18n="proc.mommy.sub">Маммопластика + абдоминопластика + липосакция в один день.</p>
+          <span class="proc-ov-cta" data-i18n="proc.cta">Подробнее →</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONSULT CTA -->
+<section class="section" style="background:var(--slate);position:relative;overflow:hidden">
+  <div style="position:absolute;inset:0;background:url('../consultation-room.webp') center/cover no-repeat;opacity:.12"></div>
+  <div class="wrap" style="position:relative;z-index:2;text-align:center">
+    <p class="overline" style="color:var(--aqua);margin-bottom:14px" data-i18n="form.overline">Запись</p>
+    <h2 class="h2" style="color:var(--white);margin-bottom:20px" data-r data-i18n="form.h2">Начните<br>с разговора.</h2>
+    <p class="body-lg" style="color:rgba(255,255,255,.65);margin-bottom:36px;max-width:480px;margin-left:auto;margin-right:auto" data-i18n="form.desc">Первая консультация — бесплатно. Хирург изучает ваши цели и рассказывает реалистичный план.</p>
+    <a class="btn-primary" href="../index.html#consult" data-i18n="nav.cta">Консультация →</a>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+<script src="../assets/site.js"></script>
+<script src="../assets/layout.js"></script>
+<script>
+injectLayout('../', 'procedures')
+
+function filterProc(cat, btn) {
+  document.querySelectorAll('.proc-overview-grid .chip, .chip').forEach(c => c.classList.remove('active'))
+  btn.classList.add('active')
+  document.querySelectorAll('.proc-ov-card').forEach(c => {
+    c.style.display = (cat === 'all' || c.dataset.cat === cat) ? '' : 'none'
+  })
+}
+
+// extra i18n keys for this page
+const extraRU = {
+  "nav.home": "Главная",
+  "proc.hero.h1": "Найдите свою процедуру.",
+  "proc.hero.desc": "Девять операций — три специализации. Индивидуальный план, 3D-симуляция Selara Mirror AI, сопровождение на каждом этапе.",
+  "proc.f.all":"Все","proc.f.face":"Лицо","proc.f.bust":"Грудь","proc.f.body":"Тело","proc.f.combined":"Комплексные",
+  "proc.rhino.title":"Ринопластика","proc.rhino.sub":"Коррекция формы и функции носа. Открытая и закрытая техника.",
+  "proc.bleph.title":"Блефаропластика","proc.bleph.sub":"Коррекция век — верхних и нижних. Возврат молодого взгляда.",
+  "proc.facelift.title":"Лифтинг лица","proc.facelift.sub":"SMAS-техника, мини-лифтинг, нити. Естественный результат.",
+  "proc.mammo.title":"Маммопластика","proc.mammo.sub":"Увеличение, уменьшение, восстановление симметрии.",
+  "proc.mastopexy.title":"Мастопексия","proc.mastopexy.sub":"Лифтинг груди — восстановление формы и положения.",
+  "proc.lipo.title":"Липосакция","proc.lipo.sub":"VASER и лазерная липосакция — точечная коррекция контура.",
+  "proc.abdo.title":"Абдоминопластика","proc.abdo.sub":"Коррекция живота, устранение диастаза, восстановление фигуры.",
+  "proc.bbl.title":"Brazilian Butt Lift","proc.bbl.sub":"Объём и форму — за счёт собственного жира. Натуральный результат.",
+  "proc.mommy.title":"Mommy Makeover","proc.mommy.sub":"Маммопластика + абдоминопластика + липосакция в один день.",
+  "proc.overline":"Процедуры","proc.cta":"Подробнее →",
+}
+const extraEN = {
+  "nav.home": "Home",
+  "proc.hero.h1": "Find your procedure.",
+  "proc.hero.desc": "Nine surgeries — three specialisations. Personalised plan, Selara Mirror AI 3D simulation, support at every stage.",
+  "proc.f.all":"All","proc.f.face":"Face","proc.f.bust":"Breast","proc.f.body":"Body","proc.f.combined":"Combined",
+  "proc.rhino.title":"Rhinoplasty","proc.rhino.sub":"Correction of nose shape and function. Open and closed techniques.",
+  "proc.bleph.title":"Blepharoplasty","proc.bleph.sub":"Upper and lower eyelid correction. Restoring a youthful, open look.",
+  "proc.facelift.title":"Face Lift","proc.facelift.sub":"SMAS technique, mini lift, threads. Natural-looking results.",
+  "proc.mammo.title":"Mammoplasty","proc.mammo.sub":"Augmentation, reduction, symmetry correction.",
+  "proc.mastopexy.title":"Mastopexy","proc.mastopexy.sub":"Breast lift — restoring shape and position.",
+  "proc.lipo.title":"Liposuction","proc.lipo.sub":"VASER and laser liposuction — targeted body contouring.",
+  "proc.abdo.title":"Abdominoplasty","proc.abdo.sub":"Tummy tuck, diastasis correction, figure restoration.",
+  "proc.bbl.title":"Brazilian Butt Lift","proc.bbl.sub":"Volume and shape using your own fat. Natural result.",
+  "proc.mommy.title":"Mommy Makeover","proc.mommy.sub":"Mammoplasty + abdominoplasty + liposuction in one day.",
+  "proc.overline":"Procedures","proc.cta":"Learn more →",
+}
+Object.assign(T.ru, extraRU)
+Object.assign(T.en, extraEN)
+</script>
+</body>
+</html>
