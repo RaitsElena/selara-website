@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Блог о пластической хирургии | SELARA | PLASTIC</title>
+<meta name="description" content="Блог клиники SELARA | PLASTIC: советы по подготовке к операции, обзор техник ринопластики и маммопластики, технология Selara Mirror AI, реабилитация после пластики.">
+<link rel="canonical" href="https://selara.clinic/blog/">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+.blog-card-img-placeholder{
+  width:100%;aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--slate);
+}
+</style>
+</head>
+<body>
+
+<div id="site-header"></div>
+
+<main>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="breadcrumb" data-r>
+      <a href="../index.html" data-i18n="nav.home">Главная</a>
+      <span>/</span>
+      <em data-i18n="nav.blog">Блог</em>
+    </nav>
+    <p class="overline" style="margin-bottom:14px" data-i18n="blog.overline">Блог</p>
+    <h1 class="h1" data-i18n="blog.h1">Блог.</h1>
+    <p class="body-lg" style="margin-top:18px;max-width:520px" data-i18n="blog.desc">Статьи о процедурах, реабилитации, технологиях и эстетике. Без воды — только то, что полезно знать перед принятием решения.</p>
+  </div>
+</section>
+
+<!-- BLOG GRID -->
+<section class="section" style="background:var(--surface)">
+  <div class="wrap">
+
+    <!-- FILTER CHIPS -->
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:52px" data-r>
+      <button class="chip active" onclick="filterBlog('all',this)"        data-i18n="proc.f.all">Все</button>
+      <button class="chip"        onclick="filterBlog('face',this)"       data-i18n="proc.f.face">Лицо</button>
+      <button class="chip"        onclick="filterBlog('bust',this)"       data-i18n="proc.f.bust">Грудь</button>
+      <button class="chip"        onclick="filterBlog('body',this)"       data-i18n="proc.f.body">Тело</button>
+      <button class="chip"        onclick="filterBlog('tips',this)"       data-i18n="blog.cat.tips">Советы</button>
+      <button class="chip"        onclick="filterBlog('tech',this)"       data-i18n="blog.cat.tech">Технологии</button>
+    </div>
+
+    <div class="blog-grid" id="blogGrid">
+
+      <!-- 1 -->
+      <a class="blog-card" href="#" data-cat="face" data-r>
+        <div class="blog-card-img-placeholder" style="background:var(--aqua)">
+          <span style="color:var(--slate)">ЛИЦО</span>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-cat" data-i18n="proc.f.face">Лицо</div>
+          <h2 class="blog-title" data-i18n="blog.1.title">Ринопластика: открытая vs закрытая техника — что выбрать?</h2>
+          <p class="blog-sub" data-i18n="blog.1.sub">Разбираем два подхода: в чём разница, кому подходит каждый, и почему хирург решает — не пациент.</p>
+          <div class="blog-meta" data-i18n="blog.1.meta">27 ноября 2026 · 5 мин</div>
+        </div>
+      </a>
+
+      <!-- 2 -->
+      <a class="blog-card" href="#" data-cat="bust" data-r data-d="1">
+        <div class="blog-card-img-placeholder" style="background:var(--peach)">
+          <span style="color:var(--ink)">ГРУДЬ</span>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-cat" data-i18n="proc.f.bust">Грудь</div>
+          <h2 class="blog-title" data-i18n="blog.2.title">Маммопластика: импланты или липофилинг?</h2>
+          <p class="blog-sub" data-i18n="blog.2.sub">Сравниваем два метода увеличения груди по ключевым параметрам: объём, ощущения, риски, реабилитация.</p>
+          <div class="blog-meta" data-i18n="blog.2.meta">20 ноября 2026 · 7 мин</div>
+        </div>
+      </a>
+
+      <!-- 3 -->
+      <a class="blog-card" href="#" data-cat="tips" data-r data-d="2">
+        <div class="blog-card-img-placeholder" style="background:var(--canvas);border:1px solid var(--border)">
+          <span>СОВЕТЫ</span>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-cat" data-i18n="blog.cat.tips">Советы</div>
+          <h2 class="blog-title" data-i18n="blog.3.title">Как подготовиться к пластической операции?</h2>
+          <p class="blog-sub" data-i18n="blog.3.sub">Чек-лист на 4 недели: анализы, питание, отказ от курения, что взять с собой и чего ждать в первые дни.</p>
+          <div class="blog-meta" data-i18n="blog.3.meta">14 ноября 2026 · 6 мин</div>
+        </div>
+      </a>
+
+      <!-- 4 -->
+      <a class="blog-card" href="#" data-cat="tech" data-r>
+        <div class="blog-card-img-placeholder" style="background:var(--slate)">
+          <span style="color:var(--cyan)">AI · 3D</span>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-cat" data-i18n="blog.cat.tech">Технологии</div>
+          <h2 class="blog-title" data-i18n="blog.4.title">Selara Mirror AI: как работает 3D-симуляция</h2>
+          <p class="blog-sub" data-i18n="blog.4.sub">Как система строит модель на реальных фото, насколько она точна и почему это не «фотошоп».</p>
+          <div class="blog-meta" data-i18n="blog.4.meta">8 ноября 2026 · 4 мин</div>
+        </div>
+      </a>
+
+      <!-- 5 -->
+      <a class="blog-card" href="#" data-cat="body" data-r data-d="1">
+        <div class="blog-card-img-placeholder" style="background:var(--aqua)">
+          <span style="color:var(--slate)">ТЕЛО</span>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-cat" data-i18n="proc.f.body">Тело</div>
+          <h2 class="blog-title" data-i18n="blog.5.title">Липосакция vs абдоминопластика: что подходит вам?</h2>
+          <p class="blog-sub" data-i18n="blog.5.sub">Когда достаточно липосакции, а когда нужна тамми-так. Критерии выбора по анатомическим показаниям.</p>
+          <div class="blog-meta" data-i18n="blog.5.meta">1 ноября 2026 · 5 мин</div>
+        </div>
+      </a>
+
+      <!-- 6 -->
+      <a class="blog-card" href="#" data-cat="tips" data-r data-d="2">
+        <div class="blog-card-img-placeholder" style="background:var(--canvas);border:1px solid var(--border)">
+          <span>СОВЕТЫ</span>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-cat" data-i18n="blog.cat.tips">Советы</div>
+          <h2 class="blog-title" data-i18n="blog.6.title">Восстановление после пластики: что важно знать</h2>
+          <p class="blog-sub" data-i18n="blog.6.sub">Питание, компрессия, активность, сон, уход за швами — подробный гид по каждой неделе реабилитации.</p>
+          <div class="blog-meta" data-i18n="blog.6.meta">25 октября 2026 · 8 мин</div>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- SUBSCRIBE CTA -->
+<section class="section" style="background:var(--slate);position:relative;overflow:hidden">
+  <div style="position:absolute;inset:0;background:url('../consultation-room.webp') center/cover no-repeat;opacity:.12"></div>
+  <div class="wrap" style="position:relative;z-index:2;text-align:center">
+    <p class="overline" style="color:var(--aqua);margin-bottom:14px" data-i18n="form.overline">Запись</p>
+    <h2 class="h2" style="color:var(--white);margin-bottom:20px" data-r data-i18n="blog.cta.h2">Готовы к разговору<br>с хирургом?</h2>
+    <p class="body-lg" style="color:rgba(255,255,255,.65);margin-bottom:36px;max-width:460px;margin-left:auto;margin-right:auto" data-i18n="blog.cta.desc">Статьи — хороший старт. Консультация — следующий шаг. Первая — бесплатно.</p>
+    <a class="btn-primary" href="../index.html#consult" data-i18n="nav.cta">Консультация →</a>
+  </div>
+</section>
+
+</main>
+
+<div id="site-footer"></div>
+<script src="../assets/site.js"></script>
+<script src="../assets/layout.js"></script>
+<script>
+injectLayout('../', 'blog')
+
+function filterBlog(cat, btn) {
+  document.querySelectorAll('#blogGrid .chip, .chip').forEach(c => c.classList.remove('active'))
+  btn.classList.add('active')
+  document.querySelectorAll('.blog-card').forEach(c => {
+    c.style.display = (cat === 'all' || c.dataset.cat === cat) ? '' : 'none'
+  })
+}
+
+const extraRU = {
+  "nav.home":"Главная",
+  "blog.overline":"Блог","blog.h1":"Блог.",
+  "blog.desc":"Статьи о процедурах, реабилитации, технологиях и эстетике. Без воды — только то, что полезно знать.",
+  "blog.cat.tips":"Советы","blog.cat.tech":"Технологии",
+  "proc.f.all":"Все","proc.f.face":"Лицо","proc.f.bust":"Грудь","proc.f.body":"Тело",
+  "blog.1.title":"Ринопластика: открытая vs закрытая техника — что выбрать?",
+  "blog.1.sub":"Разбираем два подхода: в чём разница, кому подходит каждый.",
+  "blog.1.meta":"27 ноября 2026 · 5 мин",
+  "blog.2.title":"Маммопластика: импланты или липофилинг?",
+  "blog.2.sub":"Сравниваем два метода: объём, ощущения, риски, реабилитация.",
+  "blog.2.meta":"20 ноября 2026 · 7 мин",
+  "blog.3.title":"Как подготовиться к пластической операции?",
+  "blog.3.sub":"Чек-лист на 4 недели: анализы, питание, отказ от курения, первые дни после.",
+  "blog.3.meta":"14 ноября 2026 · 6 мин",
+  "blog.4.title":"Selara Mirror AI: как работает 3D-симуляция",
+  "blog.4.sub":"Как система строит модель на реальных фото и почему это не «фотошоп».",
+  "blog.4.meta":"8 ноября 2026 · 4 мин",
+  "blog.5.title":"Липосакция vs абдоминопластика: что подходит вам?",
+  "blog.5.sub":"Когда достаточно липосакции, а когда нужна тамми-так.",
+  "blog.5.meta":"1 ноября 2026 · 5 мин",
+  "blog.6.title":"Восстановление после пластики: что важно знать",
+  "blog.6.sub":"Питание, компрессия, активность, сон — гид по каждой неделе реабилитации.",
+  "blog.6.meta":"25 октября 2026 · 8 мин",
+  "blog.cta.h2":"Готовы к разговору<br>с хирургом?",
+  "blog.cta.desc":"Статьи — хороший старт. Консультация — следующий шаг. Первая — бесплатно.",
+}
+const extraEN = {
+  "nav.home":"Home",
+  "blog.overline":"Blog","blog.h1":"Blog.",
+  "blog.desc":"Articles on procedures, recovery, technology, and aesthetics. No fluff — only what matters before making a decision.",
+  "blog.cat.tips":"Tips","blog.cat.tech":"Technology",
+  "proc.f.all":"All","proc.f.face":"Face","proc.f.bust":"Breast","proc.f.body":"Body",
+  "blog.1.title":"Rhinoplasty: open vs closed technique — which to choose?",
+  "blog.1.sub":"Breaking down the two approaches: differences, indications, and why the surgeon decides.",
+  "blog.1.meta":"27 November 2026 · 5 min",
+  "blog.2.title":"Mammoplasty: implants or fat transfer?",
+  "blog.2.sub":"Comparing two augmentation methods: volume, feel, risks, recovery.",
+  "blog.2.meta":"20 November 2026 · 7 min",
+  "blog.3.title":"How to prepare for plastic surgery?",
+  "blog.3.sub":"A 4-week checklist: tests, nutrition, quitting smoking, what to expect post-op.",
+  "blog.3.meta":"14 November 2026 · 6 min",
+  "blog.4.title":"Selara Mirror AI: how 3D simulation works",
+  "blog.4.sub":"How the system builds a model from real photos and why it is not 'Photoshop'.",
+  "blog.4.meta":"8 November 2026 · 4 min",
+  "blog.5.title":"Liposuction vs abdominoplasty: which suits you?",
+  "blog.5.sub":"When liposuction is enough and when a tummy tuck is needed.",
+  "blog.5.meta":"1 November 2026 · 5 min",
+  "blog.6.title":"Recovery after plastic surgery: what you need to know",
+  "blog.6.sub":"Nutrition, compression, activity, sleep — a guide for every week of rehabilitation.",
+  "blog.6.meta":"25 October 2026 · 8 min",
+  "blog.cta.h2":"Ready to talk<br>to a surgeon?",
+  "blog.cta.desc":"Articles are a good start. A consultation is the next step. First one is free.",
+}
+Object.assign(T.ru, extraRU)
+Object.assign(T.en, extraEN)
+</script>
+</body>
+</html>
