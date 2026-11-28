@@ -134,10 +134,19 @@
 /* ── HERO SOCIAL PROOF ── */
 .hero-proof{display:flex;align-items:center;gap:14px;margin-top:28px;padding-top:28px;border-top:1px solid var(--border)}
 .proof-avatars{display:flex;align-items:center}
-.proof-av{width:36px;height:36px;border-radius:50%;border:2.5px solid var(--canvas);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff;flex-shrink:0}
+.proof-av{width:36px;height:36px;border-radius:50%;border:2.5px solid var(--canvas);flex-shrink:0;object-fit:cover;object-position:top center;display:block}
 .proof-av+.proof-av{margin-left:-11px}
 .proof-info{font-size:14px;color:var(--muted);line-height:1.35}
 .proof-num{font-size:18px;font-weight:700;color:var(--ink);display:block}
+
+/* ── IG FEED GRID ── */
+.ig-feed-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.ig-feed-item{border-radius:16px;overflow:hidden;aspect-ratio:1;background:var(--canvas)}
+.ig-feed-item img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block;transition:transform .45s var(--ease)}
+.ig-feed-item:hover img{transform:scale(1.05)}
+.ig-feed-row2{position:relative;margin-top:10px}
+.ig-feed-row2::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(255,254,250,0) 0%,var(--surface) 82%);pointer-events:none;z-index:1}
+@media(max-width:640px){.ig-feed-grid{grid-template-columns:repeat(2,1fr)}}
 
 /* ── IG FLOATING ELEMENTS ── */
 @keyframes igfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
@@ -231,11 +240,11 @@
     </div>
     <div class="hero-proof">
       <div class="proof-avatars">
-        <span class="proof-av" style="background:#C4A07A">А</span>
-        <span class="proof-av" style="background:#8FA3B1">К</span>
-        <span class="proof-av" style="background:#A07890">Н</span>
-        <span class="proof-av" style="background:#7A9C8A">M</span>
-        <span class="proof-av" style="background:#B19070">Л</span>
+        <img class="proof-av" src="./after-face-life.webp" alt="">
+        <img class="proof-av" src="./hero-portrait.webp" alt="">
+        <img class="proof-av" src="./before-face-clinic.webp" alt="">
+        <img class="proof-av" src="./process-reveal.webp" alt="">
+        <img class="proof-av" src="./after-body-life.webp" alt="">
       </div>
       <div class="proof-info">
         <strong class="proof-num">1 200+</strong>
@@ -245,18 +254,6 @@
   </div>
   <div class="hero-right" data-rr>
     <div class="hero-photo"></div>
-    <!-- Floating IG notification -->
-    <div class="ig-float-card" style="top:28px;left:-20px">
-      <div class="ig-float-av">А</div>
-      <div class="ig-float-txt">
-        <span class="ig-float-name">@anastasia_m</span>
-        <span class="ig-float-msg" data-i18n="hero.ig.msg">Нос мечты — это реально ✨</span>
-      </div>
-    </div>
-    <!-- Like pill -->
-    <div class="ig-like-pill" style="bottom:120px;left:-30px">
-      ❤️ <span>5 847</span> <span data-i18n="hero.ig.likes">нравится</span>
-    </div>
     <div class="hero-badge">
       <div class="hero-badge-title">Selara Mirror · AI</div>
       <div class="hero-badge-sub" data-i18n="hero.badge">Результат виден до операции</div>
@@ -264,168 +261,31 @@
   </div>
 </section>
 
-<!-- STORIES STRIP -->
-<section class="stories-strip">
+<!-- IG FEED -->
+<section style="background:var(--surface);padding:52px 0">
   <div class="wrap">
-    <div class="stories-scroll">
-      <a class="story-item" href="./procedures/">
-        <div class="story-ring clinic">
-          <div class="story-ring-inner">
-            <div class="story-av-txt">S</div>
-          </div>
-        </div>
-        <span class="story-name">selara.clinic</span>
-        <span class="story-proc" data-i18n="story.clinic">новые посты</span>
-      </a>
-      <a class="story-item" href="./procedures/rhinoplasty/">
-        <div class="story-ring">
-          <div class="story-ring-inner">
-            <img src="./after-face-life.webp" alt="" class="story-av-img">
-          </div>
-        </div>
-        <span class="story-name">@katya_tbl</span>
-        <span class="story-proc" data-i18n="story.rhino">ринопластика</span>
-      </a>
-      <a class="story-item" href="./procedures/mammoplasty/">
-        <div class="story-ring">
-          <div class="story-ring-inner">
-            <img src="./after-body-life.webp" alt="" class="story-av-img">
-          </div>
-        </div>
-        <span class="story-name">@marina_baku</span>
-        <span class="story-proc" data-i18n="story.mammo">маммопластика</span>
-      </a>
-      <a class="story-item" href="./procedures/liposuction/">
-        <div class="story-ring">
-          <div class="story-ring-inner">
-            <div class="story-av-txt" style="background:#E8D5C4;color:#8B6950">Н</div>
-          </div>
-        </div>
-        <span class="story-name">@natasha_dubai</span>
-        <span class="story-proc" data-i18n="story.lipo">липосакция</span>
-      </a>
-      <a class="story-item" href="./procedures/blepharoplasty/">
-        <div class="story-ring">
-          <div class="story-ring-inner">
-            <img src="./before-face-clinic.webp" alt="" class="story-av-img">
-          </div>
-        </div>
-        <span class="story-name">@luda_tbilisi</span>
-        <span class="story-proc" data-i18n="story.bleph">блефаропластика</span>
-      </a>
-      <a class="story-item" href="./procedures/bbl/">
-        <div class="story-ring">
-          <div class="story-ring-inner">
-            <div class="story-av-txt" style="background:#D4C4E8;color:#6B50A0">M</div>
-          </div>
-        </div>
-        <span class="story-name">@maryam_kz</span>
-        <span class="story-proc">BBL</span>
-      </a>
-      <a class="story-item" href="./procedures/face-lift/">
-        <div class="story-ring">
-          <div class="story-ring-inner">
-            <div class="story-av-txt" style="background:#C4E0D4;color:#2D6B55">О</div>
-          </div>
-        </div>
-        <span class="story-name">@olga_msk</span>
-        <span class="story-proc" data-i18n="story.facelift">лифтинг лица</span>
-      </a>
-      <a class="story-item" href="./procedures/mommy-makeover/">
-        <div class="story-ring">
-          <div class="story-ring-inner">
-            <div class="story-av-txt" style="background:#E8C4C4;color:#8B3030">С</div>
-          </div>
-        </div>
-        <span class="story-name">@sofiya_amu</span>
-        <span class="story-proc" data-i18n="story.mommy">mommy makeover</span>
-      </a>
-      <a class="story-item" href="./procedures/abdominoplasty/">
-        <div class="story-ring">
-          <div class="story-ring-inner">
-            <img src="./before-body-clinic.webp" alt="" class="story-av-img">
-          </div>
-        </div>
-        <span class="story-name">@dasha_almaty</span>
-        <span class="story-proc" data-i18n="story.abdo">абдоминопластика</span>
-      </a>
-      <a class="story-item" href="./procedures/mastopexy/">
-        <div class="story-ring">
-          <div class="story-ring-inner">
-            <div class="story-av-txt" style="background:#E8DCC4;color:#7A6030">В</div>
-          </div>
-        </div>
-        <span class="story-name">@vika_spb</span>
-        <span class="story-proc" data-i18n="story.masto">мастопексия</span>
-      </a>
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:24px" data-r>
+      <div>
+        <p class="overline overline-cyan" style="margin-bottom:8px" data-i18n="igfeed.overline">Instagram</p>
+        <h2 style="font-size:clamp(1.4rem,2.5vw,2rem);font-weight:700;line-height:1.15" data-i18n="igfeed.h2">Нас выбирают<br>блогерши.</h2>
+        <p style="font-size:13px;color:var(--muted);margin-top:8px">@katya_tbl · @marina_baku · @natasha_dubai · @vika_life · @maryam_kz</p>
+      </div>
+      <a href="https://instagram.com/selara.clinic" class="btn-ghost" style="font-size:14px;flex-shrink:0" data-i18n="igfeed.cta">@selara.clinic →</a>
     </div>
-  </div>
-</section>
-
-<!-- BLOGGERS -->
-<section class="section" style="background:var(--canvas);padding-top:60px;padding-bottom:60px">
-  <div class="wrap">
-    <div style="text-align:center;margin-bottom:40px" data-r>
-      <p class="overline overline-cyan" style="margin-bottom:12px" data-i18n="blog.overline">@selara.clinic в Instagram</p>
-      <h2 class="h2" style="max-width:480px;margin:0 auto" data-i18n="blog.h2">Нас выбирают<br>блогерши.</h2>
+    <div class="ig-feed-grid" data-r data-d="1">
+      <div class="ig-feed-item"><img src="./after-face-life.webp" alt="SELARA result"></div>
+      <div class="ig-feed-item"><img src="./after-body-life.webp" alt="SELARA result"></div>
+      <div class="ig-feed-item"><img src="./process-reveal.webp" alt="Result reveal"></div>
+      <div class="ig-feed-item"><img src="./before-face-clinic.webp" alt="Consultation"></div>
     </div>
-    <div class="bloggers-row" data-r data-d="1">
-      <div class="blogger-item">
-        <div class="blogger-ring">
-          <div class="blogger-ring-inner">
-            <img src="./after-face-life.webp" alt="" class="blogger-av">
-          </div>
-        </div>
-        <span class="blogger-handle">@katya_tbl</span>
-        <span class="blogger-subs">248k · <span class="blogger-verified">✦ SELARA</span></span>
-      </div>
-      <div class="blogger-item">
-        <div class="blogger-ring">
-          <div class="blogger-ring-inner">
-            <img src="./after-body-life.webp" alt="" class="blogger-av">
-          </div>
-        </div>
-        <span class="blogger-handle">@marina_baku</span>
-        <span class="blogger-subs">512k · <span class="blogger-verified">✦ SELARA</span></span>
-      </div>
-      <div class="blogger-item">
-        <div class="blogger-ring">
-          <div class="blogger-ring-inner">
-            <div class="blogger-av">Н</div>
-          </div>
-        </div>
-        <span class="blogger-handle">@natasha_dubai</span>
-        <span class="blogger-subs">1.2M · <span class="blogger-verified">✦ SELARA</span></span>
-      </div>
-      <div class="blogger-item">
-        <div class="blogger-ring">
-          <div class="blogger-ring-inner">
-            <div class="blogger-av" style="background:#E8DCC4;color:#7A6030">В</div>
-          </div>
-        </div>
-        <span class="blogger-handle">@vika_life</span>
-        <span class="blogger-subs">384k · <span class="blogger-verified">✦ SELARA</span></span>
-      </div>
-      <div class="blogger-item">
-        <div class="blogger-ring">
-          <div class="blogger-ring-inner">
-            <div class="blogger-av" style="background:#D4C4E8;color:#6B50A0">M</div>
-          </div>
-        </div>
-        <span class="blogger-handle">@maryam_kz</span>
-        <span class="blogger-subs">921k · <span class="blogger-verified">✦ SELARA</span></span>
-      </div>
-      <div class="blogger-item">
-        <div class="blogger-ring">
-          <div class="blogger-ring-inner">
-            <div class="blogger-av" style="background:#C4E0D4;color:#2D6B55">О</div>
-          </div>
-        </div>
-        <span class="blogger-handle">@olga_beauty</span>
-        <span class="blogger-subs">673k · <span class="blogger-verified">✦ SELARA</span></span>
+    <div class="ig-feed-row2">
+      <div class="ig-feed-grid">
+        <div class="ig-feed-item"><img src="./process-consult.webp" alt="Consultation"></div>
+        <div class="ig-feed-item"><img src="./before-body-clinic.webp" alt="Before surgery"></div>
+        <div class="ig-feed-item"><img src="./process-recovery.webp" alt="Recovery"></div>
+        <div class="ig-feed-item"><img src="./process-preop.webp" alt="Pre-op"></div>
       </div>
     </div>
-    <p class="body" style="text-align:center;margin-top:28px;color:var(--muted)" data-i18n="blog.note">Упоминают SELARA в своих историях и рекомендуют подругам</p>
   </div>
 </section>
 
@@ -439,7 +299,7 @@
     <div class="brands-grid" data-r data-d="1">
       <a class="brand-card" href="./procedures/face-lift/">
         <img src="./card-face.webp" alt="SELARA | FACE" class="brand-card-img">
-        <div class="brand-card-body">
+        <div class="brand-card-body" style="background:linear-gradient(to top,rgba(3,183,223,.92) 0%,transparent 100%)">
           <img src="./SELARA_FACE_dark.svg" alt="SELARA FACE" class="brand-card-logo">
           <div class="brand-card-desc" data-i18n="brands.face.desc">Ринопластика, блефаропластика, лифтинг, контурная пластика лица</div>
           <div class="brand-card-cta" data-i18n="brands.more">Подробнее →</div>
@@ -447,7 +307,7 @@
       </a>
       <a class="brand-card" href="./procedures/mammoplasty/">
         <img src="./card-bust.webp" alt="SELARA | BUST" class="brand-card-img">
-        <div class="brand-card-body">
+        <div class="brand-card-body" style="background:linear-gradient(to top,rgba(190,75,120,.92) 0%,transparent 100%)">
           <img src="./SELARA_BUST_dark.svg" alt="SELARA BUST" class="brand-card-logo">
           <div class="brand-card-desc" data-i18n="brands.bust.desc">Маммопластика, коррекция, мастопексия, ревизионные операции</div>
           <div class="brand-card-cta" data-i18n="brands.more">Подробнее →</div>
@@ -455,7 +315,7 @@
       </a>
       <a class="brand-card" href="./procedures/liposuction/">
         <img src="./card-body.webp" alt="SELARA | BODY" class="brand-card-img">
-        <div class="brand-card-body">
+        <div class="brand-card-body" style="background:linear-gradient(to top,rgba(180,128,40,.92) 0%,transparent 100%)">
           <img src="./SELARA_BODY_dark.svg" alt="SELARA BODY" class="brand-card-logo">
           <div class="brand-card-desc" data-i18n="brands.body.desc">Липосакция, абдоминопластика, BBL, коррекция фигуры</div>
           <div class="brand-card-cta" data-i18n="brands.more">Подробнее →</div>
